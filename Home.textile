@@ -1,1 +1,1 @@
-Welcome to the malupdaterosx-cocoa wiki!
+This is a rewrite of the current MAL Updater OS X 2.0 Beta. The functionality of the program will be merged back into MAL Client OS X once the rewrite gets into full gear.
