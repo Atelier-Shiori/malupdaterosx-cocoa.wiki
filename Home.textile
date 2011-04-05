@@ -12,7 +12,7 @@ Growl.framework
 JSON.framework
 BWToolkitFramework.framework
 3. Open Project in XCode. If you are using XCode 4, you also need to have XCode 3 installed. Create a smlink to the MacOS 10.5 SDK.
-sudo ln -s /Developer/SDKs/MacOSX10.5.sdk /<XCode 4 Directory/SDKs
+sudo ln -s /Developer/SDKs/MacOSX10.5.sdk /<XCode 4 Directory/SDKs/MacOSX10.5.sdk
 4. Go to Product > Build to build the project. Now you can run your newly compiled MAL Updater OS X.
 <h2>License - New BSD</h2>
 Copyright (c) 2009-2010, James M. 
