@@ -1,7 +1,10 @@
-This is a rewrite of the current MAL Updater OS X 2.0 Beta. The functionality of the program will be merged back into MAL Client OS X once the rewrite gets into full gear.
+This is a native version of MAL Updater OS X, written entirely from Cocoa and Objective-C opposed to RealBasic and Ruby. The scrobbling features of MAL Updater OS X will be included in MAL Client OS X when I am ready to overhaul the program to Cocoa.
 
 <h2>Why MAL Updater OS X gives me a message "Unofficial MAL API is unaviliable. Contact the Unofficial MAL API Developers?"</h2>
 At times, the Unofficial MAL API can be unreliable at times since it's a layer on top of the incomplete MAL API. You should contact the developer of the API instead of filing a bug report for this program since I have no control over it. Blame the owner of MyAnimeList for not having a complete and easy to use API.
+
+Since 2.0. you can change the API URL. If you have the Unofficial MAL API installed in a different location, you may change the URL where MAL Updater OS X will perform the operations.
+
 <h2>Building Instructions</h2>
 1. Get the Source
 2. Make sure you have these frameworks so you can compile
@@ -10,10 +13,12 @@ Sparkle.framework (GC Version)
 OgreKit.framework
 Growl.framework
 JSON.framework
-BWToolkitFramework.framework
+BWToolkitFramework.framework (Will be removed in MAL Updater OS X 2.2 as IBPlugins aren't supported in XCode 4. Will be replaced with Omni Frameworks for preferences window.)
 3. Open Project in XCode. If you are using XCode 4, you also need to have XCode 3 installed. Create a smlink to the MacOS 10.5 SDK.
 sudo ln -s /Developer/SDKs/MacOSX10.5.sdk /<XCode 4 Directory/SDKs/MacOSX10.5.sdk
 4. Go to Product > Build to build the project. Now you can run your newly compiled MAL Updater OS X.
+<b>Note:</b> Since IBPlugins aren't supported in XCode 4, you will not be able to edit any of the xib files. We will be phasing out BWTookitFramework in the future and use OmniAppkit to design the preferences window. To edit these files, install XCode 3.2.x in a different directory.
+
 <h2>License - New BSD</h2>
 Copyright (c) 2009-2010, James M. 
 All rights reserved.
