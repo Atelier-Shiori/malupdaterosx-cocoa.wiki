@@ -6,18 +6,7 @@ At times, the Unofficial MAL API can be unreliable at times since it's a layer o
 Since 2.0. you can change the API URL. If you have the Unofficial MAL API installed in a different location, you may change the URL where MAL Updater OS X will perform the operations.
 
 <h2>Building Instructions</h2>
-1. Get the Source
-2. Make sure you have these frameworks so you can compile
-CMrashReporter.framework
-Sparkle.framework (GC Version)
-OgreKit.framework
-Growl.framework
-JSON.framework
-BWToolkitFramework.framework (Will be removed in MAL Updater OS X 2.2 as IBPlugins aren't supported in XCode 4. Will be replaced with Omni Frameworks for preferences window.)
-3. Open Project in XCode. If you are using XCode 4, you also need to have XCode 3 installed. Create a smlink to the MacOS 10.5 SDK.
-sudo ln -s /Developer/SDKs/MacOSX10.5.sdk /<XCode 4 Directory/SDKs/MacOSX10.5.sdk
-4. Go to Product > Build to build the project. Now you can run your newly compiled MAL Updater OS X.
-<b>Note:</b> Since IBPlugins aren't supported in XCode 4, you will not be able to edit any of the xib files. We will be phasing out BWTookitFramework in the future and use OmniAppkit to design the preferences window. To edit these files, install XCode 3.2.x in a different directory.
+See readme markdown... For Leopard users, select the 2.1 branch to get the source code compatible with your OS.
 
 <h2>License - New BSD</h2>
 Copyright (c) 2009-2011, James M. 
