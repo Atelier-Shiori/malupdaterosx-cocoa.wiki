@@ -7,7 +7,7 @@ You should see a notification stating that you should save your account informat
 # 2. Select your player
 Under Video Detection in Preferences, you can choose what player you use to watch Anime. MAL Updater OS X will check the open files to see if any video is playing and then use the file name, it will get the Anime Title and episode number that will be used to update your list. Choices are
 * mplayer (for MPlayer OS X Extended, MPlayerX or any variant)
-* qtserver (for Quicktime Player if you playing only mp4 files)
+* qtkitserver (for Quicktime Player if you playing only mp4 files)
 * VLC (for Video Lan Player)
 
 # 3. Start the Scrobbler
