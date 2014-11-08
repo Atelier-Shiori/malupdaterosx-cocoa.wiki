@@ -10,6 +10,9 @@ MAL Updater OS X uses some APIs such as Sharing Services that is not supported u
 
 2.1.4 is still available if you need it, but for the best experience and better detection of titles (plus legal stream detection), please upgrade to the latest OS.
 
+<h2>About Hummingbird.me Support?</h2>
+Use "Hachidori":http://hachidoridev.tumblr.com instead, which is the same program like MAL Updater OS X, but made just for that service.
+
 <h2>Building Instructions</h2>
 See readme markdown... 
 
