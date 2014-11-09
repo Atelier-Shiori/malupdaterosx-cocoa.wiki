@@ -20,4 +20,12 @@ For stream detection, only Crunchyroll and Daisuki is supported under Safari and
 Hint: You can have scrobbling start automatically by enabling the "Start Scrobbling at Startup" option in General Preferences.
 
 # Other Things
-Once the program detects a title, you can edit the status such as watch status or rating for that title by clicking the Edit Status button (or the icon with a piece of paper and a pencil). Also, you can view the history of what Anime the program scrobbled in the past by clicking the stopwatch icon or "View History" toolbar icon.
+Once a title is updated, you can update the status or rating by clicking the Edit Status button on the toolbar in the Status Window or going to Last Scrobbled > Edit Status from the menu.
+# Other Preference Options
+## API Settings
+Allow you to set a new Atarashii-API or Unofficial MAL API URL required for this program. You can test the API using the Test API button.
+## Scrobbler
+* Start Scrobbling at Startup: As the name implies, it will start the scrobbler up automatically at program startup
+* Cache Found Show IDs: (Enabled by default) MAL Updater OS X will cache the found show ID with the detected title to reduce the time needed to update your list. This program will only record the title MAL Updater OS X detects from the video player and won't save any file names. If you don't want this, just uncheck this.
+* Clear Search Cache: While it's unlikely, if you experiencing problems with the program updating the wrong title or any other issues, you can clear the search cache.
+
