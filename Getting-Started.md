@@ -1,6 +1,6 @@
 You have downloaded MAL Updater OS X and you don't know what to do. Here are some simple steps to get it working.
 
-Gatekeeper must be disabled before using this application. When I have a job, I will add a Developer ID to this program.
+You must right click > Open the application before running this program if Gatekeeper is enabled. When I have a job, I will add a Developer ID to this program so that people with Gatekeeper enabled won't have to do this step.
 
 # 1. Set your User name and Password
 You should see a notification stating that you should save your account information first. To do this, click the Fox icon on the Menu bar, Click Preferences and then click Login. Then type your MyAnimeList Username and Password and then click Save Login.
