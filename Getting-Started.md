@@ -4,14 +4,18 @@ You have downloaded MAL Updater OS X and you don't know what to do. Here are som
 You should see a notification stating that you should save your account information first. To do this, click the Fox icon on the Menu bar, Click Preferences and then click Login. Then type your MyAnimeList Username and Password and then click Save Login.
 ![](http://skitch.chikorita157.com/step1.jpg)
 
-# 2. Select your player
-Under Video Detection in Preferences, you can choose what player you use to watch Anime. MAL Updater OS X will check the open files to see if any video is playing and then use the file name, it will get the Anime Title and episode number that will be used to update your list. Choices are
+# 2. Start the Scrobbler
+To do this, click on the Fox icon and then click "Start Scrobbling." The program will start checking for playing files every 5 minutes and if a video file is playing, it will do its magic. Once updated, if the same video file is playing or an earlier episode, it will not update the list.
+
+Also, you can scrobble on demand by choosing the Update Now option on the menu
+
+Here are the supported players:
 * mplayer (for MPlayer OS X Extended, MPlayerX or any variant)
+* mpv (fork of Mplayer 2 and Mplayer)
 * qtkitserver (for Quicktime Player if you playing only mp4 files)
 * VLC (for Video Lan Player)
 
-# 3. Start the Scrobbler
-To do this, click on the Fox icon and then click "Start Scrobbling." The program will start checking for playing files every 5 minutes and if a video file is playing, it will do its magic. Once updated, if the same video file is playing or an earlier episode, it will not update the list.
+For stream detection, only Crunchyroll and Daisuki is supported under Safari and Chrome. If you want your favorite streaming site supported, add a issue and include the URL and exact page title for the show you are watching on that site and I will add it.
 
 Hint: You can have scrobbling start automatically by enabling the "Start Scrobbling at Startup" option in General Preferences.
 
