@@ -1,5 +1,7 @@
 You have downloaded MAL Updater OS X and you don't know what to do. Here are some simple steps to get it working.
 
+Gatekeeper must be disabled before using this application. When I have a job, I will add a Developer ID to this program.
+
 # 1. Set your User name and Password
 You should see a notification stating that you should save your account information first. To do this, click the Fox icon on the Menu bar, Click Preferences and then click Login. Then type your MyAnimeList Username and Password and then click Save Login.
 ![](http://skitch.chikorita157.com/step1.jpg)
@@ -23,9 +25,25 @@ Hint: You can have scrobbling start automatically by enabling the "Start Scrobbl
 Once a title is updated, you can update the status or rating by clicking the Edit Status button on the toolbar in the Status Window or going to Last Scrobbled > Edit Status from the menu.
 # Other Preference Options
 ## API Settings
-Allow you to set a new Atarashii-API or Unofficial MAL API URL required for this program. You can test the API using the Test API button.
+Allow you to set a new Atarashii-API or Unofficial MAL API URL required for this program. You can test the API using the Test API button. This option is for advanced users only and you should use the default URL.
 ## Scrobbler
 * Start Scrobbling at Startup: As the name implies, it will start the scrobbler up automatically at program startup
 * Cache Found Show IDs: (Enabled by default) MAL Updater OS X will cache the found show ID with the detected title to reduce the time needed to update your list. This program will only record the title MAL Updater OS X detects from the video player and won't save any file names. If you don't want this, just uncheck this.
 * Clear Search Cache: While it's unlikely, if you experiencing problems with the program updating the wrong title or any other issues, you can clear the search cache.
 
+# License
+MAL Updater OS X is licensed under the New BSD License. You may make modifications to the program or release your own versions as long the copyright remains in tact on the About Screen and the Source Code
+
+Copyright © 2009-2014, Atelier Shiori.
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: 
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer. 
+
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution. 
+
+3. Neither the name of the Atelier Shiori nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS “AS IS” AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
