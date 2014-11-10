@@ -1,0 +1,38 @@
+## Why you made this program?
+I finally decided that I wanted to make a scrobbler program similar to MAL Updater for Windows. While there is a version that is made in Ruby and launched every 10 minutes with Launchd, I wanted to make a more user friendly version that everyone can use. Thus, I learned some Objective-C (I ditched Realbasic since it's a bloated language and only used Carbon) and with some trial and error, I released the first 2.0 version in August of 2010. While the program was put in hiatus in 2012, development was resumed in 2014 as I started hosting the Unofficial MAL API on my own server with SSL encryption enabled.
+
+## What happened to MAL Client OS X?
+Considering that Realbasic is a mess to program with without buying plugins, I decided to discontinue development for it. A replacement done in Objective C will be made whenever I feel like it (shouldn't be overly difficult), but it will have a different name and have all the scrobbler functions included.
+
+## How lightweight it is?
+The program is currently 4 MB and will use around 18-22 MB of memory and is reasonably light on memory resources. Average memory usage is around 22 MB, but more optimizations will be done in the future.
+
+## Will there be multi language support?
+Soon, I need to make the strings localizable, which shouldn't be difficult.
+
+## What players you support?
+mplayer (all variants), mpv, SPlayerX, VLC and Quicktime.
+
+## Will be torrent support?
+Not in the foreseeable future.
+
+## About Streaming Support?
+Yes, MAL Updater OS X supports Crunchyroll and Daisuki in Safari and Chrome (other OS X browsers will be added if needed). Please note that the detection only works when the site is set to English.
+
+## Why MAL Updater OS X gives me a message "Unofficial MAL API is unaviliable. Contact the Unofficial MAL API Developers?"
+That means the host is down as we are now hosting our own Unofficial MAL API. If you have problems using the app, update to 2.1.3 and reset the API URL.
+
+However, if you find that the API URL is dead, you may host your own Unofficial API and it will still work with the application providing you have a Virtual Private Server or a virtual machine with Apache and PHP (You will need to apply for your own user agent with MyAnimeList). "More infomation here":https://bitbucket.org/ratan12/atarashii-api
+
+## Why MAL Updater OS X doesn't support Lion or Snow Leopard?
+MAL Updater OS X uses some APIs such as Sharing Services that is not supported under Lion. Also, this program has fully transitioned to Automatic Reference Counting and Snow Leopard has poor support for that. Therefore, you need to upgrade. However, you should be able to upgrade to the latest OS X version (Mavericks and Yosemite) for free.
+
+2.1.4 is still available if you need it, but for the best experience and better detection of titles (plus legal stream detection), please upgrade to the latest OS.
+
+## About Hummingbird.me Support?
+Use Hachidori instead, which is the same program like MAL Updater OS X, but made just for that service.
+
+## How do I build?
+* Install Xcode (10.8 or later SDK required)
+* Get the source by typing `git clone https://github.com/chikorita157/malupdaterosx-cocoa.git` in the terminal
+* Open the directory in the terminal and type `xcodebuild`. The built application is in build/Release
