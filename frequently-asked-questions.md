@@ -32,6 +32,9 @@ MAL Updater OS X uses some APIs such as Sharing Services that is not supported u
 ## About Hummingbird.me Support?
 Use Hachidori instead, which is the same program like MAL Updater OS X, but made just for that service.
 
+## Why Hachidori contains more features than MAL Updater OS X?
+Since not many people are using Hummingbird, I decided to add more breeding edge features before implementing them into MAL Updater OS X. Both programs share the same source code base with a few differences.
+
 ## How do I build?
 * Install Xcode (10.8 or later SDK required)
 * Get the source by typing `git clone https://github.com/chikorita157/malupdaterosx-cocoa.git` in the terminal
