@@ -36,6 +36,6 @@ Use Hachidori instead, which is the same program like MAL Updater OS X, but made
 Since not many people are using Hummingbird, I decided to add more breeding edge features before implementing them into MAL Updater OS X. Both programs share the same source code base with a few differences.
 
 ## How do I build?
-* Install Xcode (10.8 or later SDK required)
+* Install Xcode (XCode 6.1 or later required)
 * Get the source by typing `git clone https://github.com/chikorita157/malupdaterosx-cocoa.git` in the terminal
 * Open the directory in the terminal and type `xcodebuild`. The built application is in build/Release
