@@ -1,4 +1,4 @@
-Hachidori uses the following open source frameworks and classes.Note that this applications license do not apply to these classes/libraries/frameworks
+MAL Updater OS X uses the following open source frameworks and classes.Note that this applications license do not apply to these classes/libraries/frameworks
 
 * [OniGuruma Regular Expression Framework](https://github.com/sonoisa/OgreKit) - Licensed under modified BSD license.
 
