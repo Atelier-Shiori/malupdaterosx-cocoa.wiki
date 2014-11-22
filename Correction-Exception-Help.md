@@ -1,6 +1,4 @@
-**This only applies to Alpha 4, which is unreleased. Unless you built the nightly version, this document is subject to change.**
-
-While Hachidori will detect most titles correctly most of the time, there may be cases where titles are not properly detected. To alleviate this, a feature has been added to correct incorrect updates or add titles to the exception list. Detected titles (from media player or stream), Corrected Titles and the associated ID will be stored in the program's preferences file.
+While MAL Updater OS X will detect most titles correctly most of the time, there may be cases where titles are not properly detected. To alleviate this, a feature has been added to correct incorrect updates or add titles to the exception list. Detected titles (from media player or stream), Corrected Titles and the associated ID will be stored in the program's preferences file.
 
 # Correction
 If you feel that the program updated the incorrect title on the list, you can correct this by either clicking the Correct toolbar icon or Last Scrobbled Title > Correct Title
