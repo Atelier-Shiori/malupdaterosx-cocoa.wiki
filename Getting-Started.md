@@ -30,7 +30,9 @@ Allow you to set a new Atarashii-API or Unofficial MAL API URL required for this
 * Start Scrobbling at Startup: As the name implies, it will start the scrobbler up automatically at program startup
 * Cache Found Show IDs: (Enabled by default) MAL Updater OS X will cache the found show ID with the detected title to reduce the time needed to update your list. This program will only record the title MAL Updater OS X detects from the video player and won't save any file names. If you don't want this, just uncheck this.
 * Clear Search Cache: While it's unlikely, if you experiencing problems with the program updating the wrong title or any other issues, you can clear the search cache.
+
 ## UI Settings
+
 If changed, MAL Updater OS X must be restarted to take effect.
 * Disable Yosemite Titlebar - If enabled, the old style window titlebar.
 * Disable Vibrance - If enabled, Yosemite Vibrance transparency effect will be disabled.
