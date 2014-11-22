@@ -1,11 +1,11 @@
 ## Why you made this program?
-I finally decided that I wanted to make a scrobbler program similar to MAL Updater for Windows. While there is a version that is made in Ruby and launched every 10 minutes with Launchd, I wanted to make a more user friendly version that everyone can use. Thus, I learned some Objective-C (I ditched Realbasic since it's a bloated language and only used Carbon) and with some trial and error, I released the first 2.0 version in August of 2010. While the program was put in hiatus in 2012, development was resumed in 2014 as I started hosting the Unofficial MAL API on my own server with SSL encryption enabled.
+I finally decided that I wanted to make a scrobbler program similar to MAL Updater for Windows. While there is a version that was made in Ruby and launched every 10 minutes with Launchd, I wanted to make a more user friendly version that everyone can use. Thus, I learned some Objective-C (I ditched Realbasic since it's a bloated language and only used Carbon) and with some trial and error, I released the first 2.0 version in August of 2010. While the program was put in hiatus in 2012, development was resumed in 2014 as I started hosting the Unofficial MAL API on my own server with SSL encryption enabled.
 
 ## What happened to MAL Client OS X?
 Considering that Realbasic is a mess to program with without buying plugins, I decided to discontinue development for it. A replacement done in Objective C will be made whenever I feel like it (shouldn't be overly difficult), but it will have a different name and have all the scrobbler functions included.
 
 ## How lightweight it is?
-The program is currently 4 MB and will use around 18-22 MB of memory. It's reasonably light on memory resources. Average memory usage is around 22 MB, but more optimizations will be done in the future.
+The program is currently 4 MB and will use around 18-22 MB of memory in most cases. It's reasonably light on memory resources. Average memory usage is around 22 MB, but more optimizations will be done in the future.
 
 ## Will there be multi language support?
 Soon, I need to make the strings localizable, which shouldn't be difficult.
