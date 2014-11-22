@@ -5,7 +5,7 @@ I finally decided that I wanted to make a scrobbler program similar to MAL Updat
 Considering that Realbasic is a mess to program with without buying plugins, I decided to discontinue development for it. A replacement done in Objective C will be made whenever I feel like it (shouldn't be overly difficult), but it will have a different name and have all the scrobbler functions included.
 
 ## How lightweight it is?
-The program is currently 4 MB and will use around 18-22 MB of memory in most cases. It's reasonably light on memory resources. Average memory usage is around 22 MB, but more optimizations will be done in the future.
+The program is currently 3.1 MB and will use around 18-22 MB of memory in most cases. It's reasonably light on memory resources. Average memory usage is around 22 MB, but more optimizations will be done in the future.
 
 ## Will there be multi language support?
 Soon, I need to make the strings localizable, which shouldn't be difficult.
