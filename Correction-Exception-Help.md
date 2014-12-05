@@ -23,4 +23,7 @@ Note that you can change the detected title, but you should leave this alone and
 * Export - Allows you to export your exception rules (useful if you have multiple computers)
 
 # Ignore Directories
-This option allows you to add directories you don't want Hachidori update titles for. You should use this if you are playing video files stored in folders that are not Anime related.
+This option allows you to add directories you don't want MAL Updater OS X update titles for. You should use this if you are playing video files stored in folders that are not Anime related.
+
+# Ignore Filenames
+This option allows you to create rules to ignore certain file names. You can use Regular Expressions supported by the [Oniguruma Regular Expression engine](http://www.geocities.jp/kosako3/oniguruma/doc/RE.txt).
