@@ -8,7 +8,9 @@ MAL Updater OS X uses the following open source frameworks and classes.Note that
 
 * NSString_stripHtml - Licensed under MIT License
 
-* ASIHTTPRequest - Licensed under New BSD License
+* ASIHTTPRequest - Licensed under New BSD License (Version 2.1.8 or earlier)
+
+* MASShortcut - Licensed under the BSD License
 
 * [Anitomy](https://github.com/erengy/anitomy) via Anitomy Objective C Wrapper - Licensed under GNU Public License version 3 (Source code and license included in this repo)
 
