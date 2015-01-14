@@ -19,6 +19,8 @@ Not in the foreseeable future.
 ## About Streaming Support?
 Yes, MAL Updater OS X supports Crunchyroll and Daisuki in Safari and Chrome (other OS X browsers will be added if needed). Please note that the detection only works when the site is set to English.
 
+2.2 will support AnimeNewsNetwork video player, Viz Neon Valley and AnimeLab.
+
 ## Why MAL Updater OS X gives me a message "Unofficial MAL API is unaviliable. Contact the Unofficial MAL API Developers?"
 That means the host is down as we are now hosting our own Unofficial MAL API. If you have problems using the app, update to 2.1.3 and reset the API URL.
 
