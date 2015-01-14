@@ -4,6 +4,13 @@ I finally decided that I wanted to make a scrobbler program similar to MAL Updat
 ## What happened to MAL Client OS X?
 Considering that Realbasic is a mess to program with without buying plugins, I decided to discontinue development for it. A replacement done in Objective C will be made whenever I feel like it (shouldn't be overly difficult), but it will have a different name and have all the scrobbler functions included.
 
+## How does it work?
+MAL Updater OS X will check for playing media every five minutes as long Auto-Scrobble is turned on or on demand. When it starts checking, it will use a unix command lsof to find if there are playing media files in a media player. If so, it will parse the filename of the media file that is playing and use it to update your MyAnimeList. 
+
+Note: Only use one media player at a time, or it will conflict with the scrobbler.
+
+MAL Updater OS X also works with legal stream sites. It will check all the tabs open in Chrome or Safari (via the Scripting Bridge) and check if a user is watching a show on a site like Crunchyroll. It will parse that information to update your list. Stream support only supports the English version of the site.
+
 ## How lightweight it is?
 The program is currently 3.1 MB and will use around 18-22 MB of memory in most cases. It's reasonably light on memory resources. Average memory usage is around 22 MB, but more optimizations will be done in the future.
 
@@ -12,6 +19,8 @@ Soon, I need to make the strings localizable, which shouldn't be difficult.
 
 ## What players you support?
 mplayer (all variants), mpv, SPlayerX, VLC and Quicktime.
+
+2.2 adds support for Kodi (formerly XBMC)
 
 ## Will be torrent support?
 Not in the foreseeable future.
