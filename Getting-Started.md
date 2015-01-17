@@ -18,8 +18,9 @@ Here are the supported players:
 * mpv (fork of Mplayer 2 and Mplayer)
 * qtkitserver (for Quicktime Player if you playing only mp4 files)
 * VLC (for Video Lan Player)
+* Kodi (For Kodi, formerly XBMC. Only supports video files played locally or over a network share)
 
-For stream detection, only Crunchyroll and Daisuki is supported under Safari and Chrome. If you want your favorite streaming site supported, add a issue and include the URL and exact page title for the show you are watching on that site and I will add it.
+For stream detection, only Crunchyroll, Daisuki, AnimeNewsNetwork, Viz and Animelab is supported under Safari and Chrome. Netflix detection only works in Safari and Webkit. If you want your favorite streaming site supported, add a issue and include the URL and exact page title for the show you are watching on that site and I will add it.
 
 Hint: You can have scrobbling start automatically by enabling the "Start Scrobbling at Startup" option in General Preferences.
 
@@ -29,6 +30,8 @@ Once a title is updated, you can update the status or rating by clicking the Edi
 ## API Settings
 Allow you to set a new Atarashii-API or Unofficial MAL API URL required for this program. You can test the API using the Test API button. This option is for advanced users only and you should use the default URL.
 ## Scrobbler
+* Start MAL Updater OS X at Startup: As the name suggests, if enabled, MAL Updater OS X will start when your Mac starts up.
+* Confirm new titles before adding/Confirm before updating title - If any of these options are enabled, MAL Updater OS X will ask you if you want to add a new title or update an existing one before applying the update. This can be helpful if you want to check if the scrobbler is detecting the right title before applying it. If not, you can always correct it. Correcting will automatically confirm the update with the correct title.
 * Start Scrobbling at Startup: As the name implies, it will start the scrobbler up automatically at program startup
 * Cache Found Show IDs: (Enabled by default) MAL Updater OS X will cache the found show ID with the detected title to reduce the time needed to update your list. This program will only record the title MAL Updater OS X detects from the video player and won't save any file names. If you don't want this, just uncheck this.
 * Clear Search Cache: While it's unlikely, if you experiencing problems with the program updating the wrong title or any other issues, you can clear the search cache.
@@ -40,9 +43,9 @@ If changed, MAL Updater OS X must be restarted to take effect.
 * Disable Vibrance - If enabled, Yosemite Vibrance transparency effect will be disabled.
 
 # License
-MAL Updater OS X is licensed under the New BSD License. You may make modifications to the program or release your own versions as long the copyright remains in tact on the About Screen and the Source Code
+MAL Updater OS X is licensed under the New BSD License. You may make modifications to the program or release your own versions as long the copyright remains in tact on the About Screen and the Source Code. Note that other libraries and helper tools may have different licenses. Refer to them by looking at the Credits page of this wiki.
 
-Copyright © 2009-2014, Atelier Shiori.
+Copyright © 2009-2015, Atelier Shiori.
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: 
