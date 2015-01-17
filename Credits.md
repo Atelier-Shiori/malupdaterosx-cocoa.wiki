@@ -1,4 +1,5 @@
 MAL Updater OS X uses the following open source frameworks and classes.Note that this applications license do not apply to these classes/libraries/frameworks
+* [detectstream](https://github.com/chikorita157/detectstream) - This is developed my self and is licensed under GNU Public License version 3
 
 * [OniGuruma Regular Expression Framework](https://github.com/sonoisa/OgreKit) - Licensed under modified BSD license.
 
