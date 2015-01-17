@@ -30,6 +30,11 @@ The detectstream helper tool is open sourced and licensed under the GNU Public L
 
 Want your favorite streaming site supported? I want to get Funimation supported (will only work in Safari though since it requires HTML scraping), so if anyone has a subscription and want to provide the page source code and URL to an episode stream, please share on the MAL Updater OS X club forum or file an issue for this repo.
 
+## Why my video file is not being detected properly?
+Due to variances in fansub groups naming their files, there is a possibility that some files won't detect the title and episode properly. Furthermore, MAL Updater OS X might not be able to find the detected title. If it's a title issue, try adding the detected title to the Anime Exceptions List and find the correct title to override it. If it cannot detect the episode number properly, it's an issue with how the file is named. Rename it and try again. Refer to the suggested naming conventions as seen [here](https://github.com/erengy/anitomy/blob/master/README.md).
+
+Do not report file name recognition problems! I cannot fix them since MAL Updater OS X now uses Anitomy for file name parsing and I do not maintain that project.  
+
 ## Why MAL Updater OS X gives me a message "Unofficial MAL API is unaviliable. Contact the Unofficial MAL API Developers?"
 That means the host is down as we are now hosting our own Unofficial MAL API. If you have problems using the app, update to 2.1.3 and reset the API URL.
 
