@@ -11,7 +11,7 @@ Also, you can choose to delete the incorrect title from the list on correction i
 
 # Exception Preferences
 ## Anime Title Exceptions
-![](http://skitch.chikorita157.com/hachidorihelp/exceptionpreferences.jpg)
+![](http://hachidori.ateliershiori.moe/assets/Exceptions.png)
 
 This tab allows you to override the detected title with the correct title without having to rename it so that MAL Updater OS X can properly update titles. Since there is no capabilities to check synonyms yet due to Unofficial MAL API limitations, you may have to add an exception to the list. Also, irregularly named filenames by some fansub groups can prevent the scrobbler from detecting the correct title.
 
@@ -24,7 +24,9 @@ Note that you can change the detected title, but you should leave this alone and
 * Export - Allows you to export your exception rules (useful if you have multiple computers)
 
 ## Ignore Directories
+![](http://hachidori.ateliershiori.moe/assets/Exceptions-1.jpg)
 This option allows you to add directories you don't want MAL Updater OS X update titles for. You should use this if you are playing video files stored in folders that are not Anime related.
 
 ## Ignore Filenames
+![](http://hachidori.ateliershiori.moe/assets/Exceptions.jpg)
 This option allows you to create rules to ignore certain file names. You can use Regular Expressions supported by the [Oniguruma Regular Expression engine](http://www.geocities.jp/kosako3/oniguruma/doc/RE.txt).
