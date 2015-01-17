@@ -1,4 +1,4 @@
-## Why you made this program?
+## Why did you made this program?
 I finally decided that I wanted to make a scrobbler program similar to MAL Updater for Windows. While there is a version that was made in Ruby and launched every 10 minutes with Launchd, I wanted to make a more user friendly version that everyone can use. Thus, I learned some Objective-C (I ditched Realbasic since it's a bloated language and only used Carbon) and with some trial and error, I released the first 2.0 version in August of 2010. While the program was put in hiatus in 2012, development was resumed in 2014 as I started hosting the Unofficial MAL API on my own server with SSL encryption enabled.
 
 ## What happened to MAL Client OS X?
