@@ -10,20 +10,21 @@ You will be presented with this window. Pick the correct title from the list or 
 Also, you can choose to delete the incorrect title from the list on correction if you know it's incorrect. If it updates a title that is on your list already and not the right title to update, uncheck this opinion. Once done, it will create an exception rule so that Hachidori will update the right file for the title it detects. This can be managed in Preferences.
 
 # Exception Preferences
+## Anime Title Exceptions
 ![](http://skitch.chikorita157.com/hachidorihelp/exceptionpreferences.jpg)
 
-Under the Exception Pane, you can manage these rules. The Add and Remove buttons does what you expect. Add allows you to create a new rule for a detected title from a file or legal stream. Remove deletes a selected row from the list. 
+This tab allows you to override the detected title with the correct title without having to rename it so that MAL Updater OS X can properly update titles. Since there is no capabilities to check synonyms yet due to Unofficial MAL API limitations, you may have to add an exception to the list. Also, irregularly named filenames by some fansub groups can prevent the scrobbler from detecting the correct title.
 
 Note that you can change the detected title, but you should leave this alone and have the program handle it.
 
-## Other options
+### Other options
 
 * Import - Allows you to import an exceptions rules (in JSON format)
 
 * Export - Allows you to export your exception rules (useful if you have multiple computers)
 
-# Ignore Directories
+## Ignore Directories
 This option allows you to add directories you don't want MAL Updater OS X update titles for. You should use this if you are playing video files stored in folders that are not Anime related.
 
-# Ignore Filenames
+## Ignore Filenames
 This option allows you to create rules to ignore certain file names. You can use Regular Expressions supported by the [Oniguruma Regular Expression engine](http://www.geocities.jp/kosako3/oniguruma/doc/RE.txt).
