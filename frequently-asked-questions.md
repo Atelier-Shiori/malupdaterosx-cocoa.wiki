@@ -26,9 +26,9 @@ mplayer (all variants), mpv, SPlayerX, VLC and Quicktime.
 Not in the foreseeable future.
 
 ## About Streaming Support?
-Yes, MAL Updater OS X supports Crunchyroll and Daisuki in Safari and Chrome (other OS X browsers will be added if needed). Please note that the detection only works when the site is set to English.
+Yes, MAL Updater OS X supports Crunchyroll, Daisuki, AnimeNewsNetwork video player, Viz and Animelab in Safari, Webkit and Chrome (other OS X browsers will be added if needed). Netflix detection only works in Safari or Webkit. Please note that legal stream detection only works when the site is set to English.
 
-2.2 will support AnimeNewsNetwork video player, Viz Neon Valley and AnimeLab.
+The detectstream helper tool is open sourced and licensed under the GNU Public License version 3, so you can use it in any of your OS X projects, as long the client you are releasing is also open source and licensed under a GPL compatible license. If you are developing an extension for legal stream detection and decide to borrow some of my work (as in the Regular Expressions), you must open source that extension or you will be violating the GPL.
 
 ## Why MAL Updater OS X gives me a message "Unofficial MAL API is unaviliable. Contact the Unofficial MAL API Developers?"
 That means the host is down as we are now hosting our own Unofficial MAL API. If you have problems using the app, update to 2.1.3 and reset the API URL.
@@ -44,7 +44,7 @@ MAL Updater OS X uses some APIs such as Sharing Services that is not supported u
 Use Hachidori instead, which is the same program like MAL Updater OS X, but made just for that service.
 
 ## Why Hachidori contains more features than MAL Updater OS X?
-Since not many people are using Hummingbird, I decided to add more breeding edge features before implementing them into MAL Updater OS X. Both programs share the same source code base with a few differences.
+As of 2.2, both programs have about the same features, except for site-specific features such as notes and privacy support.
 
 ## How do I build?
 * Install Xcode (XCode 6.1 or later required)
