@@ -7,12 +7,10 @@ Considering that Realbasic is a mess to program with without buying plugins, I d
 ## How does it work?
 MAL Updater OS X will check for playing media every five minutes as long Auto-Scrobble is turned on or on demand. When it starts checking, it will use a unix command lsof to find if there are playing media files in a media player. If so, it will parse the filename of the media file that is playing and use it to update your MyAnimeList. 
 
-Note: Only use one media player at a time, or it will conflict with the scrobbler.
-
 MAL Updater OS X also works with legal stream sites. It will check all the tabs open in Chrome or Safari (via the Scripting Bridge) and check if a user is watching a show on a site like Crunchyroll. It will parse that information to update your list. Stream support only supports the English version of the site.
 
 ## How lightweight it is?
-The program is currently 3.1 MB and will use around 18-22 MB of memory in most cases. It's reasonably light on memory resources. Average memory usage is around 22 MB, but more optimizations will be done in the future.
+The program is currently 2.8 MB and will use around 13-25 MB of memory in most cases. It's reasonably light on memory resources. Average memory usage is around 20 MB, but more optimizations will be done in the future.
 
 ## Will there be multi language support?
 Soon, I need to make the strings localizable, which shouldn't be difficult.
@@ -20,15 +18,17 @@ Soon, I need to make the strings localizable, which shouldn't be difficult.
 ## What players you support?
 mplayer (all variants), mpv, SPlayerX, VLC and Quicktime.
 
-2.2 adds support for Kodi (formerly XBMC)
+2.2 adds support for Kodi (formerly XBMC). I will add more players by request.
 
 ## Will be torrent support?
-Not in the foreseeable future.
+Not in the foreseeable future as the trend is shifting towards legal streaming (which MAL Updater OS X supports)
 
 ## About Streaming Support?
 Yes, MAL Updater OS X supports Crunchyroll, Daisuki, AnimeNewsNetwork video player, Viz and Animelab in Safari, Webkit and Chrome (other OS X browsers will be added if needed). Netflix detection only works in Safari or Webkit. Please note that legal stream detection only works when the site is set to English.
 
 The detectstream helper tool is open sourced and licensed under the GNU Public License version 3, so you can use it in any of your OS X projects, as long the client you are releasing is also open source and licensed under a GPL compatible license. If you are developing an extension for legal stream detection and decide to borrow some of my work (as in the Regular Expressions), you must open source that extension or you will be violating the GPL.
+
+Want your favorite streaming site supported? I want to get Funimation supported (will only work in Safari though since it requires HTML scraping), so if anyone has a subscription and want to provide the page source code and URL to an episode stream, please share on the MAL Updater OS X club forum or file an issue for this repo.
 
 ## Why MAL Updater OS X gives me a message "Unofficial MAL API is unaviliable. Contact the Unofficial MAL API Developers?"
 That means the host is down as we are now hosting our own Unofficial MAL API. If you have problems using the app, update to 2.1.3 and reset the API URL.
