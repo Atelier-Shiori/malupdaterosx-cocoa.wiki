@@ -2,7 +2,7 @@
 I finally decided that I wanted to make a scrobbler program similar to MAL Updater for Windows. While there is a version that was made in Ruby and launched every 10 minutes with Launchd, I wanted to make a more user friendly version that everyone can use. Thus, I learned some Objective-C (I ditched Realbasic since it's a bloated language and only used Carbon) and with some trial and error, I released the first 2.0 version in August of 2010. While the program was put in hiatus in 2012, development was resumed in 2014 as I started hosting the Unofficial MAL API on my own server with SSL encryption enabled.
 
 ## What happened to MAL Client OS X?
-Considering that Realbasic is a mess to program with without buying plugins, I decided to discontinue development for it. A replacement done in Objective C will be made whenever I feel like it (shouldn't be overly difficult), but it will have a different name and have all the scrobbler functions included.
+Considering that Realbasic is a mess to program with without buying plugins, I decided to discontinue development for it. A replacement done in Objective C will be made whenever I feel like it (shouldn't be overly difficult), but it will be renamed to MAL Updater OS X Library. It will only do library management functions.
 
 ## How does it work?
 MAL Updater OS X will check for playing media every five minutes as long Auto-Scrobble is turned on or on demand. When it starts checking, it will use a unix command lsof to find if there are playing media files in a media player. If so, it will parse the filename of the media file that is playing and use it to update your MyAnimeList. 
