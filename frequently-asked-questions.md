@@ -40,6 +40,8 @@ That means the host is down as we are now hosting our own Unofficial MAL API. If
 
 However, if you find that the API URL is dead, you may host your own Unofficial API and it will still work with the application providing you have a Virtual Private Server or a virtual machine with Apache and PHP (You will need to apply for your own user agent with MyAnimeList). "More infomation here":https://bitbucket.org/ratan12/atarashii-api
 
+Also note that even if the unofficial MAL API might be up, you may not be able to update in an event that MyAnimeList goes under maintenance. If so, try performing the update later.
+
 ## Why MAL Updater OS X doesn't support Lion or Snow Leopard?
 MAL Updater OS X uses some APIs such as Sharing Services that is not supported under Lion. Also, this program has fully transitioned to Automatic Reference Counting and Snow Leopard has poor support for that. Therefore, you need to upgrade. However, you should be able to upgrade to the latest OS X version (Mavericks and Yosemite) for free.
 
