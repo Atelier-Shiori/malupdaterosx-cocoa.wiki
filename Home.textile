@@ -2,6 +2,6 @@ MAL Updater OS X is a native MyAnimeList Scrobbler for OS X. It's written entire
 
 "Getting Started":https://github.com/chikorita157/malupdaterosx-cocoa/wiki/Getting-Started - New to MAL Updater OS X, this is the guide for you
 
-"Frequently Asked Questions":https://github.com/chikorita157/malupdaterosx-cocoa/wiki/frequently-asked-questions - Commonly asked questions
+"Frequently Asked Questions":http://malclientdev.chikorita157.com/faq/
 
 "Features":https://github.com/chikorita157/malupdaterosx-cocoa/wiki/features - List of Features MAL Updater OS X currently has or planned
