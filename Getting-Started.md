@@ -2,6 +2,8 @@ You have downloaded MAL Updater OS X and you don't know what to do. Here are som
 
 You must right click > Open the application before running this program if Gatekeeper is enabled. When I have a job, I will add a Developer ID to this program so that people with Gatekeeper enabled won't have to do this step.
 
+Note that if you running MAL Updater OS X 2.2.1, it's no longer possible to go back to the older version as the database structure will be upgraded when you update. Attempting to launch a message will show an error stating that the persistent storage cannot be loaded. If you want to revert, you should backup the database that is contained in ~/Library/Application Support/MAL Updater OS X.
+
 # 1. Set your User name and Password
 In 2.1.8, MAL Updater OS X will prompt you to open the Preference Window. If you choose to do so, just click Login to sign into your MyAnimeList account.
 
