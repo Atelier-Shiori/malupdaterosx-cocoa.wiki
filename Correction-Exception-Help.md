@@ -17,6 +17,10 @@ This tab allows you to override the detected title with the correct title withou
 
 Note that you can change the detected title, but you should leave this alone and have the program handle it.
 
+In 2.2.1, you can specify offsets and episode thresholds. The offset is the amount of episodes that will be subtracted to get the correct number. The threshold indicates the maximum episode number the rule will apply after the offset has been subtracted. This makes it possible for MAL Updater OS X to update shows that have split seasons. 
+
+If the offset and/or threshold is set to zero, the scrobbler will ignore it and apply the rule anyway. However, you won't need to mess with the threshold if you add or correct a title since MAL Updater OS X will do this automatically.
+
 ### Other options
 
 * Import - Allows you to import an exceptions rules (in JSON format)
