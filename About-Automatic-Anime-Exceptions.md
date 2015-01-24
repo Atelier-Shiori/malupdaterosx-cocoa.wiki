@@ -12,4 +12,11 @@ Using the group name from the video file name, it will check if there is any spe
 No. It just retrieves a list from a server and add entries that does not exist.
 
 # How can I contribute to the Auto Exceptions Data?
-Auto Exceptions Data relies on data from other people. You can help us out by filling out [this form](https://docs.google.com/forms/d/1Pb-VcfTKenjPzZNo0fP5_fNgJ1G0mCIfcRUmwTnPQXM/viewform?usp=send_form). If you don't feel like typing the title of the series from the file name, you can have this utility do it for you, which will provide the information you can copy and paste into the form.
+Auto Exceptions Data relies on data from other people. You can help us out by filling out [this form](https://docs.google.com/forms/d/1Pb-VcfTKenjPzZNo0fP5_fNgJ1G0mCIfcRUmwTnPQXM/viewform?usp=send_form). To generate the JSON data, [download and run this tool](https://github.com/chikorita157/autoexceptionshelper/releases/download/1.0/Auto.Exceptions.Helper.zip).
+
+## Steps
+1. Unzip and open the Auto Exceptions Helper.
+2. Specify where to get the detected title information from. The first button allows you to detect from an existing video file and the second, from an open stream on a legal streaming site such as Crunchyroll. 
+3. Find the correct title. If you know the title as shown on MyAnimeList, just type it in. Otherwise, you can search for it (it will also fill in the threshold).
+4. Specify the offset of the episode of the irregularly numbered file. For instance, for the scrobbler to recognize Fate/zero Episode 20 as a part of the second season, you need to find the total episodes for the first season, which is 13. The offset will subtract the detected episode number with the offset to get the correct episode number.
+5. Specify Threshold, if it's not filled in. Lastly, export the JSON and copy the contents into the form.
