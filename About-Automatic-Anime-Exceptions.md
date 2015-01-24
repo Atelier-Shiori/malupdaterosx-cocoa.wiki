@@ -14,6 +14,8 @@ No. It just retrieves a list from a server and add entries that does not exist.
 # How can I contribute to the Auto Exceptions Data?
 Auto Exceptions Data relies on data from other people. You can help us out by filling out [this form](https://docs.google.com/forms/d/1Pb-VcfTKenjPzZNo0fP5_fNgJ1G0mCIfcRUmwTnPQXM/viewform?usp=send_form). To generate the JSON data, [download and run this tool](https://github.com/chikorita157/autoexceptionshelper/releases/download/1.0/Auto.Exceptions.Helper.zip).
 
+The latest Auto Exceptions data can be seen [here](https://gist.github.com/chikorita157/c0bd93d061bb4c5fb081/raw/autoexceptions.json) as a raw file or on [gist](https://gist.github.com/chikorita157/c0bd93d061bb4c5fb081)
+
 ## Steps
 1 Unzip and open the Auto Exceptions Helper.
 
