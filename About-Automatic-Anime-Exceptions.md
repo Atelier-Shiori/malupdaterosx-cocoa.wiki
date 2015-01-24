@@ -1,3 +1,5 @@
+![how it looks in preferences](http://skitch.chikorita157.com/malupdaterhelp/autoexceptions.jpg)
+
 Since some groups have odd episode numbering schemes, especially with series that has split seasons, it can cause MAL Updater OS problems with certain titles since the detected episode exceeds the total episodes. While 2.2.1 introduces episode offsets to the Anime Exceptions, some people would rather have this process automated. Auto Anime Exceptions is the solution to this.
 
 # How to enable
