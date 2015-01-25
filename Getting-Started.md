@@ -18,9 +18,10 @@ Also, you can scrobble on demand by choosing the Update Now option on the menu
 Here are the supported players:
 * mplayer (for MPlayer OS X Extended, MPlayerX or any variant)
 * mpv (fork of Mplayer 2 and Mplayer)
-* qtkitserver (for Quicktime Player if you playing only mp4 files)
+* qtkitserver/Quicktime Player (for Quicktime Player if you playing only mp4 files)
 * VLC (for Video Lan Player)
 * Kodi (For Kodi, formerly XBMC. Only supports video files played locally or over a network share)
+* Other Movie Players for the Mac that is also supported: SMPlayerX and Movist
 
 For stream detection, only Crunchyroll, Daisuki, AnimeNewsNetwork, Viz and Animelab is supported under Safari and Chrome. Netflix detection only works in Safari and Webkit. If you want your favorite streaming site supported, add a issue and include the URL and exact page title for the show you are watching on that site and I will add it.
 
@@ -37,6 +38,7 @@ Allow you to set a new Atarashii-API or Unofficial MAL API URL required for this
 * Start Scrobbling at Startup: As the name implies, it will start the scrobbler up automatically at program startup
 * Cache Found Show IDs: (Enabled by default) MAL Updater OS X will cache the found show ID with the detected title to reduce the time needed to update your list. This program will only record the title MAL Updater OS X detects from the video player and won't save any file names. If you don't want this, just uncheck this.
 * Clear Search Cache: While it's unlikely, if you experiencing problems with the program updating the wrong title or any other issues, you can clear the search cache.
+* Enable Auto Exceptions: Read more about it on [this page](https://github.com/chikorita157/malupdaterosx-cocoa/wiki/About-Automatic-Anime-Exceptions)
 
 ## UI Settings
 
