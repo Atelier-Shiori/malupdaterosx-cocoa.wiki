@@ -16,4 +16,6 @@ MAL Updater OS X uses the following open source frameworks and classes.Note that
 
 * [Anitomy](https://github.com/erengy/anitomy) - Used to parse video filenames - Licensed under GNU Public License version 3 (Source code and license included in this repo)
 
+* [Sparkle](https://github.com/sparkle-project/Sparkle) - Used for automatic software updating and checking - Licensed under BSD License
+
 * Toolbar icons from [gemicon.net](http://gemicon.net)
