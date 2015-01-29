@@ -10,6 +10,8 @@ In 2.1.8, MAL Updater OS X will prompt you to open the Preference Window. If you
 You should see a notification stating that you should save your account information first. To do this, click the Fox icon on the Menu bar, Click Preferences and then click Login. Then type your MyAnimeList Username and Password and then click Save Login.
 ![](http://skitch.chikorita157.com/step1.jpg)
 
+If you changed your password, just press the reauthorize button to verify your login and create a new token.
+
 # 2. Start the Scrobbler
 To do this, click on the Fox icon and then click "Start Scrobbling." The program will start checking for playing files every 5 minutes and if a video file is playing, it will do its magic. Once updated, if the same video file is playing or an earlier episode, it will not update the list.
 
@@ -23,7 +25,7 @@ Here are the supported players:
 * Kodi (For Kodi, formerly XBMC. Only supports video files played locally or over a network share)
 * Other Movie Players for the Mac that is also supported: SMPlayerX and Movist
 
-For stream detection, only Crunchyroll, Daisuki, AnimeNewsNetwork, Viz and Animelab is supported under Safari and Chrome. Netflix detection only works in Safari and Webkit. If you want your favorite streaming site supported, add a issue and include the URL and exact page title for the show you are watching on that site and I will add it.
+For stream detection, only Crunchyroll, Daisuki, AnimeNewsNetwork, Viz and Animelab is supported under Safari (including Webkit), OmniWeb and Chrome. Netflix detection only works in Safari, OmniWeb and Webkit (if Hulu and Funimation support is added, this will also be the case). If you want your favorite streaming site supported, add a issue and include the URL and exact page title for the show you are watching on that site and I will add it.
 
 Hint: You can have scrobbling start automatically by enabling the "Start Scrobbling at Startup" option in General Preferences.
 
@@ -31,7 +33,9 @@ Hint: You can have scrobbling start automatically by enabling the "Start Scrobbl
 Once a title is updated, you can update the status or rating by clicking the Edit Status button on the toolbar in the Status Window or going to Last Scrobbled > Edit Status from the menu.
 # Other Preference Options
 ## API Settings
-Allow you to set a new Atarashii-API or Unofficial MAL API URL required for this program. You can test the API using the Test API button. This option is for advanced users only and you should use the default URL.
+Allow you to set a new Atarashii-API or Unofficial MAL API URL required for this program. You can test the API using the Test API button. This option is for advanced users only and you should use the default URL. Change this if you have a Atarashii-API endpoint running on your local machine.
+
+Once MAL Updater OS X uses any of the functions of version 2.0 of the API from Atarashii-API, Unofficial MAL API will be unsupported.
 ## Scrobbler
 * Start MAL Updater OS X at Startup: As the name suggests, if enabled, MAL Updater OS X will start when your Mac starts up.
 * Confirm new titles before adding/Confirm before updating title - If any of these options are enabled, MAL Updater OS X will ask you if you want to add a new title or update an existing one before applying the update. This can be helpful if you want to check if the scrobbler is detecting the right title before applying it. If not, you can always correct it. Correcting will automatically confirm the update with the correct title.
@@ -45,6 +49,9 @@ Allow you to set a new Atarashii-API or Unofficial MAL API URL required for this
 If changed, MAL Updater OS X must be restarted to take effect.
 * Disable Yosemite Titlebar - If enabled, the old style window titlebar.
 * Disable Vibrance - If enabled, Yosemite Vibrance transparency effect will be disabled.
+
+# Hotkeys
+This allows you to specify four different hotkeys for common functions such as toggling automatic scrobbling, on demand updating, confirming a title and showing the status window.
 
 # License
 MAL Updater OS X is licensed under the New BSD License. You may make modifications to the program or release your own versions as long the copyright remains in tact on the About Screen and the Source Code. Note that other libraries and helper tools may have different licenses. Refer to them by looking at the Credits page of this wiki.
