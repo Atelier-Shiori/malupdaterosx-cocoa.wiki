@@ -2,10 +2,10 @@ You have downloaded MAL Updater OS X and you don't know what to do. Here are som
 
 You must right click > Open the application before running this program if Gatekeeper is enabled. When I have a job, I will add a Developer ID to this program so that people with Gatekeeper enabled won't have to do this step.
 
-Note that if you running MAL Updater OS X 2.2.1, it's no longer possible to go back to the older version as the database structure will be upgraded when you update. Attempting to launch a message will show an error stating that the persistent storage cannot be loaded. If you want to revert, you should backup the database that is contained in ~/Library/Application Support/MAL Updater OS X.
+Note that if you running MAL Updater OS X 2.2.1, it's no longer possible to go back to the older version as the database structure will be upgraded when you update. Attempting to launch a message will show an error stating that the persistent storage cannot be loaded. If you want to revert, you should backup the database that is contained in ~/Library/Application Support/MAL Updater OS X. If you don't mind losing your Scrobble history, just remove that folder.
 
 # 1. Set your User name and Password
-In 2.1.8, MAL Updater OS X will prompt you to open the Preference Window. If you choose to do so, just click Login to sign into your MyAnimeList account.
+In 2.2, MAL Updater OS X will prompt you to open the Preference Window. If you choose to do so, it will take you to the Login Preferences.
 
 You should see a notification stating that you should save your account information first. To do this, click the Fox icon on the Menu bar, Click Preferences and then click Login. Then type your MyAnimeList Username and Password and then click Save Login.
 ![](http://skitch.chikorita157.com/step1.jpg)
@@ -25,7 +25,7 @@ Here are the supported players:
 * Kodi (For Kodi, formerly XBMC. Only supports video files played locally or over a network share)
 * Other Movie Players for the Mac that is also supported: SMPlayerX and Movist
 
-For stream detection, only Crunchyroll, Daisuki, AnimeNewsNetwork, Viz and Animelab is supported under Safari (including Webkit), OmniWeb and Chrome. Netflix detection only works in Safari, OmniWeb and Webkit (if Hulu and Funimation support is added, this will also be the case). If you want your favorite streaming site supported, add a issue and include the URL and exact page title for the show you are watching on that site and I will add it.
+For stream detection, only Crunchyroll, Daisuki, AnimeNewsNetwork, Viz, Animelab and Plex.tv (locally and through plex.tv/web/app) is supported under Safari (including Webkit), OmniWeb and Chrome. Netflix detection only works in Safari, OmniWeb and Webkit (if Hulu and Funimation support is added, this will also be the case). If you want your favorite streaming site supported, add a issue and include the URL and exact page title for the show you are watching on that site and I will add it.
 
 Hint: You can have scrobbling start automatically by enabling the "Start Scrobbling at Startup" option in General Preferences.
 
