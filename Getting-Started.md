@@ -25,7 +25,7 @@ Here are the supported players:
 * Kodi (For Kodi, formerly XBMC. Only supports video files played locally or over a network share)
 * Other Movie Players for the Mac that is also supported: SMPlayerX and Movist
 
-For stream detection, only Crunchyroll, Daisuki, AnimeNewsNetwork, Viz, Animelab and Plex.tv (locally and through plex.tv/web/app) is supported under Safari (including Webkit), OmniWeb and Chrome. Netflix detection only works in Safari, OmniWeb and Webkit (if Hulu and Funimation support is added, this will also be the case). If you want your favorite streaming site supported, add a issue and include the URL and exact page title for the show you are watching on that site and I will add it.
+For stream detection, only Crunchyroll, Daisuki, AnimeNewsNetwork, Viz, Animelab and Plex.tv (locally and through plex.tv/web/app) is supported under Safari (including Webkit), OmniWeb, Roccat and Chrome. Netflix detection only works in Safari, OmniWeb and Webkit (if Hulu and Funimation support is added, this will also be the case). If you want your favorite streaming site supported, add a issue and include the URL and exact page title for the show you are watching on that site and I will add it.
 
 Hint: You can have scrobbling start automatically by enabling the "Start Scrobbling at Startup" option in General Preferences.
 
