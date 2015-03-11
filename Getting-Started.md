@@ -4,6 +4,8 @@ You must right click > Open the application before running this program if Gatek
 
 Note that if you running MAL Updater OS X 2.2.1, it's no longer possible to go back to the older version as the database structure will be upgraded when you update. Attempting to launch a message will show an error stating that the persistent storage cannot be loaded. If you want to revert, you should backup the database that is contained in ~/Library/Application Support/MAL Updater OS X. If you don't mind losing your Scrobble history, just remove that folder.
 
+Yes, the API functions uses [HTTPS](http://en.wikipedia.org/wiki/HTTPS) by default, meaning that any Unofficial MAL API requests will be encrypted.
+
 # 1. Set your User name and Password
 In 2.2, MAL Updater OS X will prompt you to open the Preference Window. If you choose to do so, it will take you to the Login Preferences.
 
