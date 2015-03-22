@@ -1,6 +1,6 @@
 This page explains the Advanced Options, which is meant only for people who know what they are doing.
 
-# Kodi/Plex Theater JSON RPC Detection
+# Kodi/Plex Theater JSON RPC Detection (2.2.5 or later)
 When enabled, this option allows MAL Updater OS X detect what Kodi/Plex Theater is playing. To make it function, you must have HTTP JSON RPC enabled. This is enabled by default in Plex Theater, but not in Kodi. You can enable it by following [these steps](http://kodi.wiki/view/Webserver#Enabling_the_webserver).
 
 Note: Do not enable Basic Auth as it won't work with MAL Updater OS X. 
