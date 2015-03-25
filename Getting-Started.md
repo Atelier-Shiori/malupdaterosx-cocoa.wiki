@@ -24,7 +24,8 @@ Here are the supported players:
 * mpv (fork of Mplayer 2 and Mplayer)
 * qtkitserver/Quicktime Player (for Quicktime Player if you playing only mp4 files)
 * VLC (for Video Lan Player)
-* Kodi (For Kodi, formerly XBMC. Only supports video files played locally or over a network share)
+* Kodi (For Kodi, formerly XBMC, only supports local file detection unless you enable Kodi/Plex Theater JSON RPC Support in Advanced Preferences)
+* Plex Theater (2.2.5 or later) via JSON-RPC API.
 * Other Movie Players for the Mac that is also supported: SMPlayerX and Movist
 
 For stream detection, only Crunchyroll, Daisuki, AnimeNewsNetwork, Viz, Animelab and Plex.tv (locally and through plex.tv/web/app) is supported under Safari (including Webkit), OmniWeb, Roccat and Chrome. Netflix detection only works in Safari, OmniWeb and Webkit (if Hulu and Funimation support is added, this will also be the case). If you want your favorite streaming site supported, add a issue and include the URL and exact page title for the show you are watching on that site and I will add it.
