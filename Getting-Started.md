@@ -31,7 +31,7 @@ For stream detection, only Crunchyroll, Daisuki, AnimeNewsNetwork, Viz, Animelab
 
 Hint: You can have scrobbling start automatically by enabling the "Start Scrobbling at Startup" option in General Preferences.
 
-# MAL Updater OS X unable to find the title to update?
+# MAL Updater OS X was unable to find the title to update? Help!
 Sometimes, MAL Updater OS X can't find some titles due to the Unofficial MAL API limitations. To update this title, you will have to manually find it. To do this, click on the MAL Updater OS X icon and then click Find Unrecognized Title. From there, use the search box to find the correct title on MyAnimeList, select it and click OK. This will create an exception/override rule and the title should now update properly.
 
 # Other Things
