@@ -10,4 +10,4 @@ Limitations: The title, season and episode name needs to be shown in the label. 
 To work, you need to set the following:
 * Host: This is usually the IP address. If you running Plex Theater/Kodi on the same computer MAL Updater OS X, you only need to specify localhost. Otherwise, specify the IP address of the remote computer running Kodi/Plex Theater (for Windows, you can get the IP information by typing ipconfig in the commandline)
 * Port: The port address that Kodi/Plex Theater is running the API from. For Plex, the default port is 3005 and port 80 for Kodi. For Kodi, you can set it to whatever you have it set on your computer.
-* Use File Name Detection - Uses the filename of the playing media instead of the label. This is required if you are using a Plex Agent with your Plex Media Server. However, this option is not compatible with uPnP/DLNA.
+* Use File Name Detection - Uses the filename of the playing media instead of the label. This is required if you are using a Plex Agent with your Plex Media Server. However, this option is not compatible with uPnP/DLNA and media files being transcoded.
