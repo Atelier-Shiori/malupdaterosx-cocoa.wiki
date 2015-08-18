@@ -12,7 +12,7 @@ MAL Updater OS X has three Applescript commands you can use. Here is all of thes
 
 Example: 
 ```json
-{"id":"dungeon-ni-deai-wo-motomeru-no-wa-machigatteiru-no-darou-ka","scrobbledactualtitle":"Dungeon ni Deai wo Motomeru no wa Machigatteiru no Darou ka","source":"mplayer","scrobbledtitle":"Dungeon ni Deai wo Motomeru no wa Machigatteiru no Darou ka","scrobbledEpisode":"11"}
+{"id":"28999","scrobbledactualtitle":"Charlotte","source":"mplayer","scrobbledtitle":"Charlotte","scrobbledEpisode":"07"}
 ```
 
 **scrobblenow** _v_ : Tells MAL Updater OS X to perform an on demand scrobble.
