@@ -21,3 +21,8 @@ MAL Updater OS X uses the following open source frameworks and classes. Note tha
 * [SSKeychain](https://github.com/soffes/sskeychain) - Used to store account information. Licensed under MIT License
 
 * Toolbar icons from [gemicon.net](http://gemicon.net)
+
+# Donator List
+Here is a list of people who donated to this project
+
+* Sebastian H.
