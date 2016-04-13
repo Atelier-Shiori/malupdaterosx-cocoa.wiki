@@ -47,6 +47,7 @@ Once MAL Updater OS X uses any of the functions of version 2.0 of the API from A
 * Confirm new titles before adding/Confirm before updating title - If any of these options are enabled, MAL Updater OS X will ask you if you want to add a new title or update an existing one before applying the update. This can be helpful if you want to check if the scrobbler is detecting the right title before applying it. If not, you can always correct it. Correcting will automatically confirm the update with the correct title.
 * Start Scrobbling at Startup: As the name implies, it will start the scrobbler up automatically at program startup
 * Cache Found Show IDs: (Enabled by default) MAL Updater OS X will cache the found show ID with the detected title to reduce the time needed to update your list. This program will only record the title MAL Updater OS X detects from the video player and won't save any file names. If you don't want this, just uncheck this.
+* Use Hummingbird.me Search API - MAL Updater OS X will search for the title using the Hummingbird.me search API, which also provides alternate titles and such to improve recognition accuracy along with providing the MAL ID. Not enabled by default.
 * Clear Search Cache: While it's unlikely, if you experiencing problems with the program updating the wrong title or any other issues, you can clear the search cache.
 * Enable Auto Exceptions: Read more about it on [this page](https://github.com/chikorita157/malupdaterosx-cocoa/wiki/About-Automatic-Anime-Exceptions)
 
