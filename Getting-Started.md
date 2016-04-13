@@ -26,7 +26,7 @@ Here are the supported players:
 * VLC (for Video Lan Player)
 * Kodi (For Kodi, formerly XBMC, only supports local file detection unless you enable Kodi/Plex Theater JSON RPC Support in Advanced Preferences)
 * Plex Theater (2.2.5 or later) via JSON-RPC API.
-* Other Movie Players for the Mac that is also supported: SMPlayerX and Movist
+* Other Movie Players for the Mac that is also supported: SMPlayerX and Movist along with programs that stream to Airplay/Chromecast that use ffmpeg such as Beamer (2.2.10 or later).
 
 For stream detection, only Crunchyroll, Daisuki, AnimeNewsNetwork, Viz, Animelab and Plex.tv (locally and through plex.tv/web/app) is supported under Safari (including Webkit), OmniWeb, Roccat and Chrome. Netflix detection only works in Safari, OmniWeb and Webkit (if Hulu and Funimation support is added, this will also be the case). If you want your favorite streaming site supported, add a issue and include the URL and exact page title for the show you are watching on that site and I will add it.
 
@@ -47,7 +47,7 @@ Once MAL Updater OS X uses any of the functions of version 2.0 of the API from A
 * Confirm new titles before adding/Confirm before updating title - If any of these options are enabled, MAL Updater OS X will ask you if you want to add a new title or update an existing one before applying the update. This can be helpful if you want to check if the scrobbler is detecting the right title before applying it. If not, you can always correct it. Correcting will automatically confirm the update with the correct title.
 * Start Scrobbling at Startup: As the name implies, it will start the scrobbler up automatically at program startup
 * Cache Found Show IDs: (Enabled by default) MAL Updater OS X will cache the found show ID with the detected title to reduce the time needed to update your list. This program will only record the title MAL Updater OS X detects from the video player and won't save any file names. If you don't want this, just uncheck this.
-* Use Hummingbird.me Search API - MAL Updater OS X will search for the title using the Hummingbird.me search API, which also provides alternate titles and such to improve recognition accuracy along with providing the MAL ID. Not enabled by default.
+* Use Hummingbird.me Search API - MAL Updater OS X will search for the title using the Hummingbird.me search API, which also provides alternate titles and such to improve recognition accuracy along with providing the MAL ID. Not enabled by default. (2.2.10 or later)
 * Clear Search Cache: While it's unlikely, if you experiencing problems with the program updating the wrong title or any other issues, you can clear the search cache.
 * Enable Auto Exceptions: Read more about it on [this page](https://github.com/chikorita157/malupdaterosx-cocoa/wiki/About-Automatic-Anime-Exceptions)
 
