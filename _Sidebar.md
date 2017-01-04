@@ -1,5 +1,6 @@
 # Navigation
 * [Getting Started](https://github.com/chikorita157/malupdaterosx-cocoa/wiki/Getting-Started) 
+* [Donation Keys](https://github.com/Atelier-Shiori/malupdaterosx-cocoa/wiki/Donation-Keys)
 * [Frequently Asked Questions](http://malupdaterosx.ateliershiori.moe/faq/)
 * [Features](http://malupdaterosx.ateliershiori.moe/features/)
 * [Correction Exceptions Help](https://github.com/chikorita157/malupdaterosx-cocoa/wiki/Correction-Exception-Help)
