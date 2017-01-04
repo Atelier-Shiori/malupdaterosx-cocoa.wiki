@@ -4,4 +4,6 @@ In 2.3, you will be able to remove this message by obtaining a donation key. The
 
 ![](http://skitch.chikorita157.com/2017-01-04_13-08-17.png)
 
-You can obtain a donation key by [donating](http://malupdaterosx.ateliershiori.moe/donate/) a minimum of 5 dollars via PayPal or supporting us on Patreon. You may use the key as many Macs you want, but you cannot share it. If you share it, the key will be revoked.
+You can obtain a donation key by [donating](http://malupdaterosx.ateliershiori.moe/donate/) a minimum of 5 dollars via PayPal or supporting us on Patreon. You may use the key as many Macs you want, but you cannot share it. If you are caught sharing it, the key will be revoked.
+
+If you lost your key, you can retrieve it [here](https://updates.ateliershiori.moe/keycheck/lostkey.php).
