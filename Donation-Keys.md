@@ -1,4 +1,4 @@
-While MAL Updater OS X is open source software, hosting the Atarashii-API and maintaining the Apple Developer Program costs money. This is why the donation reminder dialog will show up once in a while. Note that we do not restrict the operation of the program.
+While MAL Updater OS X is free and open source software, hosting the Atarashii-API and maintaining the Apple Developer Program costs money. This is why the donation reminder dialog will show up once in a while. Note that we do not restrict the operation of the program.
 
 In 2.3, you will be able to remove this message by obtaining a donation key. The donation key requires online activation to work and MAL Updater OS X will check the validity of the key when it's on the internet at launch. The donation key is encrypted and when it's checked, it will be decrypted and checked against a database.
 
