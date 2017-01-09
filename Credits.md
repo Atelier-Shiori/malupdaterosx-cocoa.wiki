@@ -28,3 +28,4 @@ MAL Updater OS X uses the following open source frameworks and classes. Note tha
 Here is a list of people who donated to this project
 
 * Sebastian H.
+* Max W.
