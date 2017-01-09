@@ -22,6 +22,8 @@ MAL Updater OS X uses the following open source frameworks and classes. Note tha
 
 * [string_score](https://github.com/kurige/string_score) - Used for comparing the score of two matches to ensure accurate matches - Licensed under MIT License
 
+* [Reachability](https://github.com/tonymillion/Reachability) - Detects if MAL Updater OS X can communicate to Atarashii API, used for offline queuing. - Licensed under BSD License
+
 * Toolbar icons from [gemicon.net](http://gemicon.net)
 
 # Donator List
