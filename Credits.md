@@ -3,6 +3,7 @@ MAL Updater OS X uses the following open source frameworks and classes. Note tha
 * [Atarashii API](https://bitbucket.org/ratan12/atarashii-api) - Not included, but MAL Updater OS X uses this unofficial MAL API to make update functionality possible. Licensed under Apache Public License 2.0
 
 * [detectstream](https://github.com/chikorita157/detectstream) - Used for legal stream detection -This is developed by myself and is licensed under GNU Public License version 3
+* [EasyNSURLConnection](https://github.com/Atelier-Shiori/EasyNSURLConnection) - Used to create connections - This is developed by myself and is licensed under MIT License;
 
 * [OniGuruma Regular Expression Framework](https://github.com/sonoisa/OgreKit) - Used for regular expressions and parsing - Licensed under modified BSD license.
 
