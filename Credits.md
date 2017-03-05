@@ -32,3 +32,4 @@ Here is a list of people who donated to this project
 
 * Sebastian H.
 * Max W.
+* Dale S.
