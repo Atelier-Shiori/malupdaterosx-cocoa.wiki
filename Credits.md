@@ -9,6 +9,8 @@ MAL Updater OS X uses the following open source frameworks and classes. Note tha
 
 * [MASPreferences](https://github.com/shpakovski/MASPreferences) - Preferences UI - Licensed under the BSD License
 
+* [MSWeakTimer](https://github.com/mindsnacks/MSWeakTimer) - Licensed under MIT License
+
 * [PFMoveApplication](https://github.com/potionfactory/LetsMove) - Used to move the application to the Applications folder - Licensed under Public Domain
 
 * [NSString_stripHtml](https://gist.github.com/ichu501/9462312) - Used to strip HTML from synopsis in now playing window - Licensed under MIT License
