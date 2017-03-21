@@ -1,6 +1,6 @@
 In MAL Updater OS X 2.3 Beta 4, it will support updating from streamlink. While this is not automatic since it's not possible, this can act like a fronted to streamlink. This allows people to stream anime legally without using Adobe Flash to play them in the browser.
 
-Out of the sites streamlink supports, it only support these:
+Out of the sites streamlink supports, MAL Updater OS X only support these:
 * animelab
 * crunchyroll
 * daisuki
