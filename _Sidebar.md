@@ -7,5 +7,6 @@
 * [About Automatic Anime Exceptions](https://github.com/chikorita157/malupdaterosx-cocoa/wiki/About-Automatic-Anime-Exceptions)
 * [Advanced Options](https://github.com/chikorita157/malupdaterosx-cocoa/wiki/Advanced-Options)
 * [About AppleScript Support](https://github.com/chikorita157/malupdaterosx-cocoa/wiki/About-AppleScript-Support)
+* [Streamlink Support](https://github.com/Atelier-Shiori/malupdaterosx-cocoa/wiki/Streamlink-Support)
 * [Credits](https://github.com/chikorita157/malupdaterosx-cocoa/wiki/Credits)
 * [Code of Conduct](https://github.com/Atelier-Shiori/malupdaterosx-cocoa/wiki/Code-of-Conduct)
