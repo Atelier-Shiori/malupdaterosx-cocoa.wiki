@@ -28,6 +28,8 @@ MAL Updater OS X uses the following open source frameworks and classes. Note tha
 
 * [Reachability](https://github.com/tonymillion/Reachability) - Detects if MAL Updater OS X can communicate to Atarashii API, used for offline queuing. - Licensed under BSD License
 
+* [streamlinkdetect](https://github.com/Atelier-Shiori/Streamlinkdetect) - Licensed under GNU Public License version 3
+
 * Toolbar icons from [gemicon.net](http://gemicon.net)
 
 # Donator List
