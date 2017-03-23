@@ -28,7 +28,26 @@ Here are the supported players:
 * Plex Theater (2.2.5 or later) via JSON-RPC API.
 * Other Movie Players for the Mac that is also supported: SMPlayerX, Squire and Movist along with programs that stream to Airplay/Chromecast that use ffmpeg such as Beamer (2.2.10 or later).
 
-For stream detection, only Crunchyroll, Daisuki, AnimeNewsNetwork, Viz, Animelab and Plex.tv (locally and through plex.tv/web/app) is supported under Safari (including Webkit), OmniWeb, Roccat and Chrome. Netflix and Funimation detection only works in Safari, OmniWeb and Webkit (if Hulu support is added, this will also be the case). If you want your favorite streaming site supported, add a issue and include the URL and exact page title for the show you are watching on that site and I will add it.
+For stream detection, only Crunchyroll, Daisuki, AnimeNewsNetwork, Viz, Animelab, Funimation, Netflix, Viewster, MyAnimeList and Plex.tv (locally and through plex.tv/web/app) is supported under Safari (including Webkit), OmniWeb, Roccat and Chrome. If you want your favorite streaming site supported, add a issue and include the URL and exact page title for the show you are watching on that site and I will add it.
+
+Below is a streaming site compatibility list.
+
+**Site** |**Safari (including Webkit)**|**Chrome (including Chromium)**|**Omniweb**|**Roccat**
+:-----:|:-----:|:-----:|:-----:|:-----:
+Crunchyroll|Y|Y|Y|Y
+Daisuki|Y|Y|Y|Y
+Anilab|Y|Y|Y|Y
+Anime News Network|Y|Y|Y|Y
+Viz|Y|Y|Y|Y
+Funimation|Y|Y|Y|Y
+MyAnimeList|Y|Y|Y|Y
+Wakanim|Y|Y|Y|Y
+Netflix|Y|Y|Y|Y
+Viewster|Y (1)|Y|N|N
+Plex (2)|Y|Y|Y|Y
+
+1. Recent versions of Safari has Javascript execution disabled for Apple Events. You need to enable this in the "Developer" Menu. This option can be enabled in Preferences in the Advanced options
+2. Plex Stream detection do not support Plex agents. This is because it obscures the title and episode number. You must set the library to use Personal Media agent so the scrobbler can recognize the title properly.
 
 Hint: You can have scrobbling start automatically by enabling the "Start Scrobbling at Startup" option in General Preferences.
 
