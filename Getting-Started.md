@@ -1,13 +1,11 @@
 You have downloaded MAL Updater OS X and you don't know what to do. Here are some simple steps to get it working.
 
-You must right click > Open the application before running this program if Gatekeeper is enabled. When I have a job, I will add a Developer ID to this program so that people with Gatekeeper enabled won't have to do this step.
+Since the data model changes occasionally, it's no longer possible to go back to the older version as the database structure will be upgraded when you update. Attempting to launch a message will show an error stating that the persistent storage cannot be loaded. If you want to revert, you should backup the database that is contained in ~/Library/Application Support/MAL Updater OS X. If you don't mind losing your Scrobble history, just remove that folder.
 
-Note that if you running MAL Updater OS X 2.2.1, it's no longer possible to go back to the older version as the database structure will be upgraded when you update. Attempting to launch a message will show an error stating that the persistent storage cannot be loaded. If you want to revert, you should backup the database that is contained in ~/Library/Application Support/MAL Updater OS X. If you don't mind losing your Scrobble history, just remove that folder.
-
-Yes, the API functions uses [HTTPS](http://en.wikipedia.org/wiki/HTTPS) by default, meaning that any Unofficial MAL API requests will be encrypted.
+The API functions uses [HTTPS](http://en.wikipedia.org/wiki/HTTPS) by default, meaning that any Unofficial MAL API requests will be encrypted.
 
 # 1. Set your User name and Password
-In 2.2, MAL Updater OS X will prompt you to open the Preference Window. If you choose to do so, it will take you to the Login Preferences.
+MAL Updater OS X will prompt you to open the Preference Window and open the Login preferences if there is no account saved. If you choose to do so, it will take you to the Login Preferences.
 
 You should see a notification stating that you should save your account information first. To do this, click the Fox icon on the Menu bar, Click Preferences and then click Login. Then type your MyAnimeList Username and Password and then click Save Login.
 ![](http://skitch.chikorita157.com/step1.jpg)
@@ -22,11 +20,12 @@ Also, you can scrobble on demand by choosing the Update Now option on the menu
 Here are the supported players:
 * mplayer (for MPlayer OS X Extended, MPlayerX or any variant)
 * mpv (fork of Mplayer 2 and Mplayer)
+* IINA (a player based on MPV)
 * qtkitserver/Quicktime Player (for Quicktime Player if you playing only mp4 files)
 * VLC (for Video Lan Player)
 * Kodi (For Kodi, formerly XBMC, only supports local file detection unless you enable Kodi/Plex Theater JSON RPC Support in Advanced Preferences)
 * Plex Theater (2.2.5 or later) via JSON-RPC API.
-* Other Movie Players for the Mac that is also supported: SMPlayerX, Squire and Movist along with programs that stream to Airplay/Chromecast that use ffmpeg such as Beamer (2.2.10 or later).
+* Other Movie Players for the Mac that is also supported: SMPlayerX, VLCX, Squire and Movist along with programs that stream to Airplay/Chromecast that use ffmpeg such as Beamer (2.2.10 or later).
 
 For stream detection, only Crunchyroll, Daisuki, AnimeNewsNetwork, Viz, Animelab, Funimation, Netflix, Viewster, MyAnimeList and Plex.tv (locally and through plex.tv/web/app) is supported under Safari (including Webkit), OmniWeb, Roccat and Chrome. If you want your favorite streaming site supported, add a issue and include the URL and exact page title for the show you are watching on that site and I will add it.
 
