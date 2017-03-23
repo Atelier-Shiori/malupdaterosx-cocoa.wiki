@@ -58,10 +58,6 @@ In 2.2.10, you can use the Hummingbird.me Search API, which will give accurate m
 # Other Things
 Once a title is updated, you can update the status or rating by clicking the Edit Status button on the toolbar in the Status Window or going to Last Scrobbled > Edit Status from the menu.
 # Other Preference Options
-## API Settings
-Allow you to set a new Atarashii-API or Unofficial MAL API URL required for this program. You can test the API using the Test API button. This option is for advanced users only and you should use the default URL. Change this if you have a Atarashii-API endpoint running on your local machine.
-
-Once MAL Updater OS X uses any of the functions of version 2.0 of the API from Atarashii-API, Unofficial MAL API will be unsupported.
 ## Scrobbler
 * Start MAL Updater OS X at Startup: As the name suggests, if enabled, MAL Updater OS X will start when your Mac starts up.
 * Confirm new titles before adding/Confirm before updating title - If any of these options are enabled, MAL Updater OS X will ask you if you want to add a new title or update an existing one before applying the update. This can be helpful if you want to check if the scrobbler is detecting the right title before applying it. If not, you can always correct it. Correcting will automatically confirm the update with the correct title.
