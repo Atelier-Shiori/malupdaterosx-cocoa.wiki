@@ -8,7 +8,7 @@ MAL Updater OS X uses the following open source frameworks and classes. Note tha
 
 * [OniGuruma Regular Expression Framework](https://github.com/coteditor/OgreKit/) - Used for regular expressions and parsing - Licensed under modified BSD license. (versions 2.3.2 or earlier)
 
-* [CocoaOniguruma](http://limechat.net/cocoaoniguruma/) - Used for regular expressions and parsing - Licensed under BSD License.
+* [CocoaOniguruma](http://limechat.net/cocoaoniguruma/) - Used for regular expressions and parsing - Licensed under BSD License. (Versions 2.3.3 or later)
 
 * [MASPreferences](https://github.com/shpakovski/MASPreferences) - Preferences UI - Licensed under the BSD License
 
