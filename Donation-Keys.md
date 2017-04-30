@@ -2,7 +2,7 @@ While MAL Updater OS X is free and open source software, hosting the Atarashii-A
 
 In 2.2.13, you will be able to remove this message by obtaining a donation key. The donation key requires online activation to work and MAL Updater OS X will check the validity of the key when it's on the internet at launch. The donation key is encrypted and when it's checked, it will be decrypted and checked against a database.
 
-In 2.3.4, you can use your [App Store version of MAL Library](https://itunes.apple.com/us/app/mal-library/id1226620085?ls=1&mt=12) to unlock MAL Updater OS X. Just click "Register with MAL Library App Store Version" and select the copy of MAL Library. MAL Updater OS X will check if it's a valid version of MAL Library from the App Store and then removes the donation message. This is preferred as you won't have to wait for a donation key.
+In 2.3.4, you can use your [App Store version of MAL Library](https://itunes.apple.com/us/app/mal-library/id1226620085?ls=1&mt=12) to unlock MAL Updater OS X. Just click "Register with MAL Library App Store Version". MAL Updater OS X will check if it's a valid version of MAL Library from the App Store and then removes the donation message. This is preferred as you won't have to wait for a donation key.
 
 ![](http://i.imgur.com/OoF2xSv.png)
 
