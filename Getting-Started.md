@@ -44,6 +44,8 @@ Wakanim|Y|Y|Y|Y
 Netflix|Y|Y|Y|Y
 Viewster|Y (1)|Y|N|N
 Plex (2)|Y|Y|Y|Y
+VRV.co|Y|Y|Y|Y
+Hidive|Y|Y|Y|Y
 
 1. Recent versions of Safari has Javascript execution disabled for Apple Events. You need to enable this in the "Developer" Menu. This option can be enabled in Preferences in the Advanced options
 2. Plex Stream detection do not support Plex agents. This is because it obscures the title and episode number. You must set the library to use Personal Media agent so the scrobbler can recognize the title properly.
