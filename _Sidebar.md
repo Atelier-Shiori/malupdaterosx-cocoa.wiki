@@ -11,3 +11,4 @@
 * [Textual Plugin](https://github.com/Atelier-Shiori/malupdaterosx-cocoa/wiki/Textual-IRC-Plugin)
 * [Credits](https://github.com/chikorita157/malupdaterosx-cocoa/wiki/Credits)
 * [Code of Conduct](https://github.com/Atelier-Shiori/malupdaterosx-cocoa/wiki/Code-of-Conduct)
+* [Terms of Service](https://github.com/Atelier-Shiori/malupdaterosx-cocoa/wiki/Terms-of-Service)
