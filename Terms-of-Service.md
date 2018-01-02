@@ -6,4 +6,4 @@ You can check the code signature using the terminal (codesign -dv --verbose=4 /A
 
 **Usage of Account Data** The Unofficial MAL API server does not store user credentials. Account information is only used to retrieve data from MyAnimeList in a usable format that the application can use and perform update operations.
 
-**Other Application Access to the MAL API server** While access to the server for other uses besides official copies of MAL Updater OS X and MAL Library, you may use the MAL API server for a yearly fee. The fee is used to upkeep the server. Send an email to ateliershiori@chikorita157.com if you are interested. 
+**Other Application Access to the MAL API server** While access to the server for other uses besides official copies of MAL Updater OS X and MAL Library, you may use the MAL API server for a yearly fee. The fee is used to upkeep the server. Send an email to ateliershiori@moyit.pro if you are interested. 
