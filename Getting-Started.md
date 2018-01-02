@@ -34,7 +34,6 @@ Below is a streaming site compatibility list.
 **Site** |**Safari (including Webkit)**|**Chrome (including Chromium)**|**Omniweb**|**Roccat**
 :-----:|:-----:|:-----:|:-----:|:-----:
 Crunchyroll|Y|Y|Y|Y
-Daisuki|Y|Y|Y|Y
 Anilab|Y|Y|Y|Y
 Anime News Network|Y|Y|Y|Y
 Viz|Y|Y|Y|Y
@@ -46,7 +45,7 @@ Viewster|Y (1)|Y|N|N
 Plex (2)|Y|Y|Y|Y
 VRV.co|Y|Y|Y|Y
 Hidive|Y|Y|Y|Y
-
+Amazon/Anime Strike|Y (1)|Y|N|N
 1. Recent versions of Safari has Javascript execution disabled for Apple Events. You need to enable this in the "Developer" Menu. This option can be enabled in Preferences in the Advanced options
 2. Plex Stream detection do not support Plex agents. This is because it obscures the title and episode number. You must set the library to use Personal Media agent so the scrobbler can recognize the title properly.
 
