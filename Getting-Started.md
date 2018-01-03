@@ -24,10 +24,11 @@ Here are the supported players:
 * qtkitserver/Quicktime Player (for Quicktime Player if you playing only mp4 files)
 * VLC (for Video Lan Player)
 * Kodi (For Kodi, formerly XBMC, only supports local file detection unless you enable Kodi/Plex Theater JSON RPC Support in Advanced Preferences)
-* Plex Theater (2.2.5 or later) via JSON-RPC API.
+* Plex Theater (2.2.5 or later) via JSON-RPC API .
+* Plex Media Server (includes all the Plex players, including the official app)
 * Other Movie Players for the Mac that is also supported: SMPlayerX, VLCX, Squire, Niceplayer and Movist along with programs that stream to Airplay/Chromecast that use ffmpeg such as Beamer (2.2.10 or later).
 
-For stream detection, only Crunchyroll, Daisuki, AnimeNewsNetwork, Viz, Animelab, Funimation, Netflix, Viewster, MyAnimeList and Plex.tv (locally and through plex.tv/web/app) is supported under Safari (including Webkit), OmniWeb, Roccat and Chrome. If you want your favorite streaming site supported, add a issue and include the URL and exact page title for the show you are watching on that site and I will add it.
+For stream detection, only Crunchyroll, Daisuki, AnimeNewsNetwork, Viz, Animelab, Funimation, Netflix, Viewster, MyAnimeList, Vrv, Hidive, Amazon Prime Hidero (Anime Strike), and Plex.tv (locally and through plex.tv/web/app) is supported under Safari (including Webkit), OmniWeb, Roccat and Chrome. If you want your favorite streaming site supported, add a issue and include the URL and exact page title for the show you are watching on that site and I will add it.
 
 Below is a streaming site compatibility list.
 
@@ -48,7 +49,7 @@ Hidive|Y|Y|Y|Y
 Amazon/Anime Strike (3)|Y (1)|Y|N|N
 1. Recent versions of Safari has Javascript execution disabled for Apple Events. You need to enable this in the "Developer" Menu. This option can be enabled in Preferences in the Advanced options
 2. Plex Stream detection do not support Plex agents. This is because it obscures the title and episode number. You must set the library to use Personal Media agent so the scrobbler can recognize the title properly.
-3. HTML5 player is only supported for detection. The HTML5 Amazon player in Safari will only work on 2012 or later models or on some 2011 models with macOS 10.12.1 Sierra and the latest version of Safari. If you have a Mac earlier than 2012, use Google Chrome instead.
+3. HTML5 player is only supported for detection. Silverlight player is not supported. The HTML5 Amazon player in Safari will only work on 2012 or later models or on some 2011 models with macOS 10.12.1 Sierra and the latest version of Safari. If you have a Mac earlier than 2012, use Google Chrome instead.
 
 Hint: You can have scrobbling start automatically by enabling the "Start Scrobbling at Startup" option in General Preferences.
 
