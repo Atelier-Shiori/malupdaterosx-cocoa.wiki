@@ -27,6 +27,7 @@ advances
   address, without explicit permission
 * Other conduct which could reasonably be considered inappropriate in a
   professional setting
+* Complaining about restrictions of the application or donation requirement to unlock features
 
 ## Our Responsibilities
 
