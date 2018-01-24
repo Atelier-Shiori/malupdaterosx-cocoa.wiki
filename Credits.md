@@ -1,8 +1,10 @@
-MAL Updater OS X uses the following open source frameworks and classes. Note that this applications license do not apply to these classes/libraries/frameworks. This information is current as of 2.3.
+MAL Updater OS X uses the following open source frameworks and classes. Note that this applications license do not apply to these classes/libraries/frameworks. This information is current as of 2.4.
 
 * [Atarashii API](https://bitbucket.org/ratan12/atarashii-api) - Not included, but MAL Updater OS X uses this unofficial MAL API to make update functionality possible. Licensed under Apache Public License 2.0
 
-* [detectstream](https://github.com/chikorita157/detectstream) - Used for legal stream detection -This is developed by myself and is licensed under GNU Public License version 3
+* [detectstream](https://github.com/chikorita157/detectstream) - Used for legal stream detection -This is developed by myself and is licensed under MIT License
+
+* [DetectionKit](https://github.com/Atelier-Shiori/DetectionKit) - Licensed under BSD License.
 
 * [EasyNSURLConnection](https://github.com/Atelier-Shiori/EasyNSURLConnection) - Used to create connections - This is developed by myself and is licensed under MIT License
 
@@ -30,13 +32,6 @@ MAL Updater OS X uses the following open source frameworks and classes. Note tha
 
 * [Reachability](https://github.com/tonymillion/Reachability) - Detects if MAL Updater OS X can communicate to Atarashii API, used for offline queuing. - Licensed under BSD License
 
-* [streamlinkdetect](https://github.com/Atelier-Shiori/Streamlinkdetect) - Licensed under GNU Public License version 3
+* [STTwitter](https://github.com/nst/STTwitter) - Licensed under BSD License
 
 * Toolbar icons from [gemicon.net](http://gemicon.net)
-
-# Donator List
-Here is a list of people who donated to this project
-
-* Sebastian H.
-* Max W.
-* Dale S.
