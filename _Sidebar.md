@@ -6,6 +6,7 @@
 * [Correction Exceptions Help](https://github.com/chikorita157/malupdaterosx-cocoa/wiki/Correction-Exception-Help)
 * [About Automatic Anime Exceptions](https://github.com/chikorita157/malupdaterosx-cocoa/wiki/About-Automatic-Anime-Exceptions)
 * [Plex Media Server Detection](https://github.com/Atelier-Shiori/malupdaterosx-cocoa/wiki/Plex-Media-Server-Detection)
+* [Social Accounts](https://github.com/Atelier-Shiori/malupdaterosx-cocoa/wiki/Social-Accounts)
 * [Advanced Options](https://github.com/chikorita157/malupdaterosx-cocoa/wiki/Advanced-Options)
 * [About AppleScript Support](https://github.com/chikorita157/malupdaterosx-cocoa/wiki/About-AppleScript-Support)
 * [Textual Plugin](https://github.com/Atelier-Shiori/malupdaterosx-cocoa/wiki/Textual-IRC-Plugin)
