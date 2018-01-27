@@ -10,4 +10,10 @@ Here are the settings:
 * Client ID: The unique identifier used for Plex web API.
 
 # Not detecting anything?
-Hachidori will only detect sessions where the video is playing. Since a user can have multiple sessions, it will only take the one that is currently playing a video file.
+MAL Updater OS X will only detect sessions where the video is playing. Since a user can have multiple sessions, it will only take the one that is currently playing a video file.
+
+Also make sure you have done the following:
+* Authenticate your Plex Account 
+* Make sure your Plex Media Server is not blocking ICMP/Ping
+* Check to see if the hostname/IP address to your Plex Media Server is correct
+* Currently playing a file in Plex Media Player/Plex Home Theater/Plex Web
