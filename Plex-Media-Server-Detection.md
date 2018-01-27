@@ -17,3 +17,4 @@ Also make sure you have done the following:
 * Make sure your Plex Media Server is not blocking ICMP/Ping
 * Check to see if the hostname/IP address to your Plex Media Server is correct
 * Currently playing a file in Plex Media Player/Plex Home Theater/Plex Web
+* Not using any Plex Agents (having your video library set to Other Library or not having a Plex Agent set), if using Plex Web
