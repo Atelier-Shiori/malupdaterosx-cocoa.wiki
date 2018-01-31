@@ -20,6 +20,6 @@ By default, there are tweet formats predefined. To customize your own tweets to 
 # Discord
 ![](https://i.imgur.com/HIPIhAz.png)
 
-MAL Updater OS X 2.4 now have Discord sharing support. You can share what you are watching using Discord's Rich Presence. When you scrobble, even if an update is not necessary, it will update the status on Discord. Note that we cannot show poster images in Discord due to limitations with the Rich Presence API. You need to have Discord running to use this functionality
+MAL Updater OS X 2.4 now have Discord sharing support. You can share what you are watching using Discord's [Rich Presence](https://discordapp.com/rich-presence). When you scrobble, even if an update is not necessary, it will update the status on Discord. Note that we cannot show poster images in Discord due to limitations with the Rich Presence API. You need to have Discord running to use this functionality
 
 * Enable Discord Rich Presence - Enables sharing of what title you scrobbled on Discord.
