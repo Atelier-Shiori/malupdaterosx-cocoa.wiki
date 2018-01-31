@@ -1,4 +1,4 @@
-MAL Updater OS X can post updates to Twitter automatically when you scrobble a title. By setting an account in Social Accounts preferences, you can enable this.
+MAL Updater OS X can post updates to Twitter automatically when you scrobble a title and share what you are watching on Discord. By setting an account in Social Accounts preferences, you can enable this.
 
 # Twitter
 * Authenticate - This button will open a web browser where you can authorize your Twitter account to be used with MAL Updater OS X. After authorizing an app, Twitter will give you a PIN. You copy this and paste it in the PIN field in the dialog to finish the authentication. 
