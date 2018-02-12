@@ -21,6 +21,8 @@ For best results, set the following settings in Transmission under Transfer Pref
 ![](https://i.imgur.com/WMoJmPx.png)
 By clicking the Manage Rules toolbar icon on the toolbar, you can manage the rules. From here, you can remove rules and enable/disable them. If MAL Updater OS X doesn't detect any episodes in two weeks, the rule will be disabled automatically.
 
+Automatic download of torrents can also be triggered by pressing the refresh button, if "Enable torrent auto downloading" is enabled"
+
 # Torrents Preferences
 * Enable torrent auto downloading - Enables downloading of torrents automatically.
 * Auto Download frequency - Sets the frequency where MAL Updater OS X should check for new torrents. Default is 1 hour, but it can be set to 12 or 24 hours.
