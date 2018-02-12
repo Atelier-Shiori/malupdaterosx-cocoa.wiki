@@ -1,5 +1,7 @@
 In MAL Updater OS X 2.4, you can download new episodes automatically using the Torrent Browser. This feature requires you to register a donation license since this feature allows one to download Anime illegally. Additionally, this feature is closed source and is not available in the Community version.
 
+Note: We are not responsible for any legal issues as a result of using this tool. Ensure you have legal rights to the file before downloading.
+
 # Torrent Browser
 ![](https://i.imgur.com/6m1dW9S.png)
 This is where you can search for new torrents and download them. You can search by using the search field. 
