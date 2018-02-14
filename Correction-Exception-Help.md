@@ -28,9 +28,7 @@ If the offset and/or threshold is set to zero, the scrobbler will ignore it and 
 * Export - Allows you to export your exception rules (useful if you have multiple computers)
 
 ## Ignore Directories
-![](http://hachidori.ateliershiori.moe/assets/Exceptions-1.jpg)
 This option allows you to add directories you don't want MAL Updater OS X update titles for. You should use this if you are playing video files stored in folders that are not Anime related.
 
 ## Ignore Filenames
-![](http://hachidori.ateliershiori.moe/assets/Exceptions.jpg)
 This option allows you to create rules to ignore certain file names. You can use Regular Expressions supported by the [Oniguruma Regular Expression engine](http://www.geocities.jp/kosako3/oniguruma/doc/RE.txt).
