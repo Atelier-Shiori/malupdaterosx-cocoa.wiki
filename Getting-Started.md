@@ -10,7 +10,7 @@ Follow [@AtelierShiori](https://twitter.com/ateliershiori/) on Twitter for the l
 MAL Updater OS X will prompt you to open the Preference Window and open the Login preferences if there is no account saved. If you choose to do so, it will take you to the Login Preferences.
 
 You should see a notification stating that you should save your account information first. To do this, click the Fox icon on the Menu bar, Click Preferences and then click Login. Then type your MyAnimeList Username and Password and then click Save Login.
-![](blob:https://imgur.com/7f17654c-bc15-4032-b946-943defd1c5fb)
+![](https://i.imgur.com/gcDCibI.png)
 
 If you changed your password, just press the reauthorize button to verify your login and create a new token.
 
