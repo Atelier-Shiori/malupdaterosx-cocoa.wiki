@@ -4,6 +4,8 @@ Since the data model changes occasionally, it's no longer possible to go back to
 
 The API functions uses [HTTPS](http://en.wikipedia.org/wiki/HTTPS) by default, meaning that any Unofficial MAL API requests will be encrypted.
 
+Follow [@AtelierShiori](https://twitter.com/ateliershiori/) on Twitter for the latest development updates.
+
 # 1. Set your User name and Password
 MAL Updater OS X will prompt you to open the Preference Window and open the Login preferences if there is no account saved. If you choose to do so, it will take you to the Login Preferences.
 
@@ -78,20 +80,3 @@ If changed, MAL Updater OS X must be restarted to take effect.
 
 # Hotkeys
 This allows you to specify four different hotkeys for common functions such as toggling automatic scrobbling, on demand updating, confirming a title and showing the status window.
-
-# License
-MAL Updater OS X is licensed under the New BSD License. You may make modifications to the program or release your own versions as long the copyright remains in tact on the About Screen and the Source Code. Note that other libraries and helper tools may have different licenses. Refer to them by looking at the Credits page of this wiki.
-
-Copyright © 2009-2015, Atelier Shiori.
-All rights reserved.
-
-Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: 
-
-1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer. 
-
-2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution. 
-
-3. Neither the name of the Atelier Shiori nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
-
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS “AS IS” AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
