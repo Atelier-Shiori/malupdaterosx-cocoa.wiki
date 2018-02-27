@@ -32,6 +32,10 @@ Here are the supported players:
 
 For stream detection, only Crunchyroll, Daisuki, AnimeNewsNetwork, Viz, Animelab, Funimation, Netflix, Viewster, MyAnimeList, Vrv, Hidive, Amazon Prime Hidero (Anime Strike), and Plex.tv (locally and through plex.tv/web/app) is supported under Safari (including Webkit), OmniWeb, Roccat and Chrome. If you want your favorite streaming site supported, add a issue and include the URL and exact page title for the show you are watching on that site and I will add it.
 
+Note, for Amazon Prime Video or Viewster detection under macOS Sierra or later, you need to enable "Allow JavaScript from Apple Events." You can enable this by going to Preferences > Advanced and enable the "Show Develop menu in Menu Bar" option. The option should appear as shown below.
+
+![](https://i.imgur.com/dGyN9lq.png)
+
 Below is a streaming site compatibility list.
 
 **Site** |**Safari (including Webkit)**|**Chrome (including Chromium)**|**Omniweb**|**Roccat**
