@@ -12,5 +12,5 @@ To work, you need to set the following:
 * Port: The port address that Kodi/Plex Theater is running the API from. For Plex, the default port is 3005 and port 80 for Kodi. For Kodi, you can set it to whatever you have it set on your computer.
 * Use File Name Detection - Uses the filename of the playing media instead of the label. This is required if you are using a Plex Agent with your Plex Media Server. However, this option is not compatible with uPnP/DLNA and media files being transcoded.
 
-# API Settings
+# API Settings (2.4 or earlier)
 This allows you to specify a different Atarashii API URL. This is for advanced users only and you should not change these settings.
