@@ -13,7 +13,7 @@ You should see a notification stating that you should save your account informat
 ![](https://i.imgur.com/gcDCibI.png)
 
 ## MAL Updater OS X 2.5 or later
-The new Official MAL API now uses OAuth for authentication. To start the Authorization process, click the authorize process. A web view will show prompting to login and approve the App. Afterwards, MAL Updater OS X is ready to use.
+The new Official MAL API now uses OAuth for authentication. To start the Authorization process, click the authorize button. A web view will appear prompting to login and approve the App. Afterwards, MAL Updater OS X is ready to use.
 
 # 2. Start the Scrobbler
 To do this, click on the Fox icon and then click "Start Scrobbling." The program will start checking for playing files every 5 minutes and if a video file is playing, it will do its magic. Once updated, if the same video file is playing or an earlier episode, it will not update the list.
