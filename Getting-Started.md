@@ -4,7 +4,7 @@ Since the data model changes occasionally, it's no longer possible to go back to
 
 The API functions uses [HTTPS](http://en.wikipedia.org/wiki/HTTPS) by default, meaning that any Unofficial MAL API requests will be encrypted.
 
-Follow [@AtelierShiori](https://twitter.com/ateliershiori/) on Twitter for the latest development updates.
+Follow [@maluosxdev](https://twitter.com/maluosxdev/) on Twitter for the latest development updates.
 
 # 1. Set your User name and Password
 MAL Updater OS X will prompt you to open the Preference Window and open the Login preferences if there is no account saved. If you choose to do so, it will take you to the Login Preferences.
