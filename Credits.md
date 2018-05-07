@@ -6,7 +6,7 @@ MAL Updater OS X uses the following open source frameworks and classes. Note tha
 
 * [DetectionKit](https://github.com/Atelier-Shiori/DetectionKit) - Licensed under BSD License.
 
-* [EasyNSURLConnection](https://github.com/Atelier-Shiori/EasyNSURLConnection) - Used to create connections - This is developed by myself and is licensed under MIT License
+* [EasyNSURLConnection](https://github.com/Atelier-Shiori/EasyNSURLConnection) - Used to create connections - This is developed by myself and is licensed under MIT License (versions 2.4.x or earlier)
 
 * [OniGuruma Regular Expression Framework](https://github.com/coteditor/OgreKit/) - Used for regular expressions and parsing - Licensed under modified BSD license. (versions 2.3.2 or earlier)
 
@@ -26,7 +26,7 @@ MAL Updater OS X uses the following open source frameworks and classes. Note tha
 
 * [Sparkle](https://github.com/sparkle-project/Sparkle) - Used for automatic software updating and checking - Licensed under BSD License
 
-* [SSKeychain](https://github.com/soffes/sskeychain) - Used to store account information. Licensed under MIT License
+* [SAMKeychain](https://github.com/soffes/sskeychain) - Used to store account information. Licensed under MIT License
 
 * [string_score](https://github.com/kurige/string_score) - Used for comparing the score of two matches to ensure accurate matches - Licensed under MIT License
 
