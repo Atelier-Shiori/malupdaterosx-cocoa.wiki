@@ -8,5 +8,5 @@ By default, Auto Title Correction is disabled by default. To enable it, go to Pr
 # Anime Relations
 Since some groups have odd episode numbering schemes, especially with series that has split seasons, it can cause MAL Updater OS problems with certain titles since the detected episode exceeds the total episodes. Anime Relations introduced in 2.5 offers more up to date episode mappings opposed to the old system and don't depend on titles, but instead title ids.
 
-# How it works
+## How it works
 When the detected title is checked against titles, if the episode count is over, MAL Updater OS X will check the Anime Relation rules. If the rule applies, it will use the rule from Anime Relations.
