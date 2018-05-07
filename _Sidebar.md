@@ -4,7 +4,7 @@
 * [Frequently Asked Questions](http://malupdaterosx.ateliershiori.moe/faq/)
 * [Features](http://malupdaterosx.ateliershiori.moe/features/)
 * [Correction Exceptions Help](https://github.com/chikorita157/malupdaterosx-cocoa/wiki/Correction-Exception-Help)
-* [About Automatic Anime Exceptions](https://github.com/chikorita157/malupdaterosx-cocoa/wiki/About-Automatic-Anime-Exceptions)
+* [About Correction and Anime Relations](https://github.com/Atelier-Shiori/malupdaterosx-cocoa/wiki/Auto-Correction-and-Anime-Relations)
 * [Plex Media Server Detection](https://github.com/Atelier-Shiori/malupdaterosx-cocoa/wiki/Plex-Media-Server-Detection)
 * [Social Accounts](https://github.com/Atelier-Shiori/malupdaterosx-cocoa/wiki/Social-Accounts)
 * [Torrent Browser](https://github.com/Atelier-Shiori/malupdaterosx-cocoa/wiki/torrent-browser)
